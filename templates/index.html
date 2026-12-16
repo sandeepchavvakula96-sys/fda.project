@@ -1,35 +1,295 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hospital Patient Analytics</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hospital Patient Analytics</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
+
 <body>
+
 <header class="topbar">
-  <div><div class="eyebrow">FDE MINI PROJECT</div><h1>Hospital Patient Analytics</h1><p>Patient records, admissions and care insights</p></div>
-  <div class="pill">● Demo dashboard</div>
+    <div>
+        <div class="eyebrow">FDA MINI PROJECT</div>
+        <h1>Hospital Patient Analytics</h1>
+        <p>Explore patient admissions, demographics and hospital activity</p>
+    </div>
+
+    <div class="pill">● Analytics Dashboard</div>
 </header>
+
 <main class="container">
-  <section class="intro"><div><h2>Overview</h2><p>Explore patient demographics, disease patterns and hospital activity.</p></div><div class="date" id="today"></div></section>
-  <section class="kpis">
-    <article class="kpi"><span>Total patient records</span><strong id="patients">—</strong><small>Cleaned dataset</small></article>
-    <article class="kpi"><span>Average patient age</span><strong id="age">—</strong><small>Years</small></article>
-    <article class="kpi"><span>Average billing amount</span><strong id="bill">—</strong><small>Sample currency units</small></article>
-    <article class="kpi"><span>Emergency admissions</span><strong id="emergency">—</strong><small>Records marked emergency</small></article>
-  </section>
-  <section class="grid charts">
-    <article class="panel wide"><div class="panel-head"><h3>Monthly admissions</h3><span>Trend</span></div><img src="/static/charts/monthly_admissions.png" alt="Monthly admissions chart"></article>
-    <article class="panel"><div class="panel-head"><h3>Disease distribution</h3><span>Conditions</span></div><img src="/static/charts/disease_distribution.png" alt="Disease distribution chart"></article>
-    <article class="panel"><div class="panel-head"><h3>Department admissions</h3><span>Departments</span></div><img src="/static/charts/department_admissions.png" alt="Department admissions chart"></article>
-    <article class="panel"><div class="panel-head"><h3>Gender distribution</h3><span>Demographics</span></div><img src="/static/charts/gender_distribution.png" alt="Gender distribution chart"></article>
-    <article class="panel"><div class="panel-head"><h3>Patient age distribution</h3><span>Demographics</span></div><img src="/static/charts/age_distribution.png" alt="Age distribution chart"></article>
-  </section>
-  <section class="panel insights"><div class="panel-head"><h3>Key insights</h3><span>From SQL queries</span></div><ul id="insights"><li>Loading insights…</li></ul></section>
-  <section class="panel"><div class="panel-head"><h3>Recent patient records</h3><span>Latest 100 records</span></div>
-    <div class="table-wrap"><table><thead><tr><th>ID</th><th>Patient</th><th>Age</th><th>Gender</th><th>Department</th><th>Disease</th><th>Admission</th><th>Type</th><th>Billing</th><th>Appointment</th></tr></thead><tbody id="patientRows"><tr><td colspan="10">Loading…</td></tr></tbody></table></div>
-  </section>
-  <footer>Hospital Patient Data Analysis · Academic demonstration · Not for clinical decision-making</footer>
+
+    <!-- Dashboard Introduction -->
+    <section class="intro">
+        <div>
+            <h2>Dashboard Overview</h2>
+            <p>
+                Use the filters to explore patient records.
+                Cards, charts, insights and tables update together.
+            </p>
+        </div>
+
+        <div class="date" id="today"></div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters panel">
+
+        <div class="section-title">
+            <h3>Explore Patient Data</h3>
+            <button class="secondary" id="resetBtn" type="button">
+                Reset Filters
+            </button>
+        </div>
+
+        <div class="filter-grid">
+
+            <label>
+                Search Patient
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Enter patient name or ID">
+            </label>
+
+            <label>
+                Disease
+                <select id="disease">
+                    <option value="">All Diseases</option>
+                </select>
+            </label>
+
+            <label>
+                Department
+                <select id="department">
+                    <option value="">All Departments</option>
+                </select>
+            </label>
+
+            <label>
+                Gender
+                <select id="gender">
+                    <option value="">All Genders</option>
+                </select>
+            </label>
+
+            <label>
+                Admission Type
+                <select id="admission_type">
+                    <option value="">All Types</option>
+                </select>
+            </label>
+
+        </div>
+
+        <div class="filter-note" id="filterStatus">
+            Showing all records
+        </div>
+
+    </section>
+
+    <!-- Summary Cards -->
+    <section class="kpis">
+
+        <article class="kpi">
+            <span>Total Patient Records</span>
+            <strong id="patients">—</strong>
+            <small>Matching filters</small>
+        </article>
+
+        <article class="kpi">
+            <span>Average Patient Age</span>
+            <strong id="age">—</strong>
+            <small>Years</small>
+        </article>
+
+        <article class="kpi">
+            <span>Average Billing Amount</span>
+            <strong id="bill">—</strong>
+            <small>Sample currency units</small>
+        </article>
+
+        <article class="kpi">
+            <span>Emergency Admissions</span>
+            <strong id="emergency">—</strong>
+            <small>Matching records</small>
+        </article>
+
+        <article class="kpi">
+            <span>Completed Appointments</span>
+            <strong id="completed">—</strong>
+            <small>Matching records</small>
+        </article>
+
+    </section>
+
+    <!-- Charts -->
+    <section class="grid charts">
+
+        <article class="panel wide">
+            <div class="panel-head">
+                <h3>Monthly Admissions</h3>
+                <span>Admission Trend</span>
+            </div>
+
+            <div class="chart-box">
+                <canvas id="monthlyChart"></canvas>
+            </div>
+        </article>
+
+        <article class="panel">
+            <div class="panel-head">
+                <h3>Disease Distribution</h3>
+                <span>Conditions</span>
+            </div>
+
+            <div class="chart-box">
+                <canvas id="diseaseChart"></canvas>
+            </div>
+        </article>
+
+        <article class="panel">
+            <div class="panel-head">
+                <h3>Department Admissions</h3>
+                <span>Workload</span>
+            </div>
+
+            <div class="chart-box">
+                <canvas id="departmentChart"></canvas>
+            </div>
+        </article>
+
+        <article class="panel">
+            <div class="panel-head">
+                <h3>Gender Distribution</h3>
+                <span>Demographics</span>
+            </div>
+
+            <div class="chart-box">
+                <canvas id="genderChart"></canvas>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- Automatic Insights -->
+    <section class="panel insights">
+
+        <div class="panel-head">
+            <h3>Key Insights</h3>
+            <span>Based on current selection</span>
+        </div>
+
+        <ul id="insights">
+            <li>Loading insights...</li>
+        </ul>
+
+    </section>
+
+    <!-- Patient Records -->
+    <section class="panel">
+
+        <div class="panel-head table-heading">
+
+            <div>
+                <h3>Patient Records</h3>
+                <span class="subtext" id="recordCount">
+                    Loading records...
+                </span>
+            </div>
+
+            <a
+                class="download"
+                id="exportBtn"
+                href="/api/export">
+                Download Filtered CSV ↓
+            </a>
+
+        </div>
+
+        <div class="table-wrap">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Patient</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Department</th>
+                        <th>Disease</th>
+                        <th>Admission</th>
+                        <th>Type</th>
+                        <th>Billing</th>
+                        <th>Appointment</th>
+                    </tr>
+                </thead>
+
+                <tbody id="patientRows">
+                    <tr>
+                        <td colspan="10">Loading patient records...</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- CSV Upload -->
+    <section class="panel upload">
+
+        <div class="panel-head">
+            <h3>Upload and Clean Dataset</h3>
+            <span>CSV only · Maximum 10 MB</span>
+        </div>
+
+        <p>
+            Upload a CSV file containing the required patient fields.
+            The application will clean the data and rebuild the SQLite database.
+        </p>
+
+        <form id="uploadForm">
+
+            <input
+                type="file"
+                id="csvFile"
+                accept=".csv"
+                required>
+
+            <button type="submit">
+                Upload and Process CSV
+            </button>
+
+        </form>
+
+        <p
+            id="uploadMessage"
+            class="upload-message"
+            aria-live="polite">
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        Hospital Patient Data Analysis |
+        Academic Demonstration |
+        Not for clinical decision-making.
+        Bundled sample data is synthetic.
+    </footer>
+
 </main>
+
 <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
-</body></html>
+
+</body>
+</html>
