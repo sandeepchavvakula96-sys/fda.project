@@ -1,0 +1,12 @@
+{
+  "raw_rows": 603,
+  "clean_rows": 600,
+  "duplicates_removed": 3,
+  "charts": [
+    "age_distribution.png",
+    "department_admissions.png",
+    "disease_distribution.png",
+    "gender_distribution.png",
+    "monthly_admissions.png"
+  ]
+}

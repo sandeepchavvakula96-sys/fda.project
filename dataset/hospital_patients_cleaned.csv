@@ -1,0 +1,601 @@
+patient_id,patient_name,age,gender,department,disease,admission_date,discharge_date,admission_type,billing_amount,appointment_status,length_of_stay,age_group
+P0001,Meera Iyer,9,Male,Dermatology,Diabetes,2025-07-18,2025-07-28,Elective,65055.17,Cancelled,10,0-17
+P0002,Aditya Iyer,9,Female,Neurology,Skin Allergy,2025-01-09,2025-01-11,Elective,70200.59,Completed,2,0-17
+P0003,Arjun Das,41,Male,Cardiology,Asthma,2024-06-14,2024-06-16,Elective,31102.92,No-Show,2,36-55
+P0004,Rohan Nair,57,Female,Orthopedics,Fracture,2024-11-21,2024-12-04,Emergency,14383.17,Completed,13,56-75
+P0005,Nisha Iyer,84,Female,Neurology,Hypertension,2025-06-27,2025-07-03,Emergency,12348.45,Completed,6,76+
+P0006,Arjun Singh,43,Female,Cardiology,Pneumonia,2024-08-29,2024-09-02,Elective,27582.61,Cancelled,4,36-55
+P0007,Vihaan Das,40,Male,Neurology,Heart Disease,2025-08-10,2025-08-22,Emergency,2114.75,Cancelled,12,36-55
+P0008,Meera Nair,13,Male,Pediatrics,Fracture,2025-07-23,2025-08-02,Urgent,13173.05,Completed,10,0-17
+P0009,Meera Das,40,Male,Pediatrics,Migraine,2025-05-02,2025-05-12,Urgent,48193.8,Completed,10,36-55
+P0010,Vihaan Iyer,58,Female,Neurology,Fracture,2025-03-16,2025-03-17,Elective,21033.95,Completed,1,56-75
+P0011,Ananya Iyer,78,Male,Pediatrics,Migraine,2024-07-24,2024-08-06,Elective,35433.3,Cancelled,13,76+
+P0012,Vihaan Sharma,46,Female,General Medicine,Heart Disease,2024-08-22,2024-08-25,Urgent,14966.19,Completed,3,36-55
+P0013,Rohan Iyer,85,Female,Orthopedics,Diabetes,2024-04-21,2024-04-28,Elective,31711.35,Completed,7,76+
+P0014,Vihaan Gupta,28,Male,Orthopedics,Heart Disease,2024-09-07,2024-09-09,Emergency,82426.23,Completed,2,18-35
+P0015,Meera Nair,24,Female,Neurology,Fracture,2025-06-07,2025-06-19,Urgent,18397.34,Completed,12,18-35
+P0016,Arjun Reddy,82,Female,Cardiology,Pneumonia,2025-08-13,2025-08-22,Elective,37579.77,Completed,9,76+
+P0017,Sana Singh,13,Female,Cardiology,Pneumonia,2025-03-02,2025-03-04,Urgent,29043.41,Completed,2,0-17
+P0018,Ishaan Rao,4,Female,Neurology,Skin Allergy,2025-05-09,2025-05-11,Urgent,30463.63,Completed,2,0-17
+P0019,Nisha Iyer,27,Male,Orthopedics,Hypertension,2024-01-17,2024-01-20,Urgent,43824.73,No-Show,3,18-35
+P0020,Arjun Iyer,8,Female,Dermatology,Asthma,2024-04-27,2024-05-06,Urgent,38149.11,Completed,9,0-17
+P0021,Aditya Rao,33,Male,Cardiology,Asthma,2025-08-26,2025-08-27,Elective,24983.02,Completed,1,18-35
+P0022,Nisha Nair,10,Female,Pediatrics,Skin Allergy,2025-06-17,2025-06-28,Emergency,4623.95,Completed,11,0-17
+P0023,Kavya Iyer,50,Female,General Medicine,Diabetes,2024-09-27,2024-10-02,Emergency,44507.27,Completed,5,36-55
+P0024,Ishaan Reddy,86,Female,Neurology,Fracture,2025-12-24,2026-01-07,Elective,75955.05,Completed,14,76+
+P0025,Aditya Reddy,77,Female,Pediatrics,Hypertension,2025-10-12,2025-10-16,Elective,32700.42,Completed,4,76+
+P0026,Vihaan Kumar,46,Male,Dermatology,Diabetes,2025-06-21,2025-07-02,Emergency,70897.91,Completed,11,36-55
+P0027,Sana Nair,68,Female,Dermatology,Asthma,2024-05-10,2024-05-16,Elective,82647.51,Completed,6,56-75
+P0028,Nisha Sharma,28,Female,Neurology,Diabetes,2024-11-12,2024-11-15,Elective,11673.01,Completed,3,18-35
+P0029,Arjun Iyer,84,Male,Neurology,Hypertension,2025-05-21,2025-06-01,Elective,43824.73,Completed,11,76+
+P0030,Aarav Patel,65,Female,Cardiology,Fracture,2025-02-18,2025-03-03,Elective,81294.54,Completed,13,56-75
+P0031,Aarav Rao,87,Male,Pediatrics,Pneumonia,2025-11-06,2025-11-13,Emergency,126613.09,No-Show,7,76+
+P0032,Ishaan Gupta,10,Male,Orthopedics,Fracture,2024-05-01,2024-05-10,Elective,2989.37,Completed,9,0-17
+P0033,Kavya Iyer,26,Male,Neurology,Pneumonia,2025-08-28,2025-09-01,Elective,51859.45,Completed,4,18-35
+P0034,Nisha Iyer,55,Male,Dermatology,Pneumonia,2024-03-27,2024-04-02,Urgent,22194.6,Completed,6,36-55
+P0035,Kavya Gupta,90,Female,Cardiology,Fracture,2025-06-28,2025-07-10,Emergency,70359.46,Completed,12,76+
+P0036,Aditya Gupta,54,Female,Cardiology,Asthma,2025-11-05,2025-11-08,Emergency,11143.42,Completed,3,36-55
+P0037,Ishaan Das,64,Male,Cardiology,Migraine,2024-02-10,2024-02-13,Urgent,28052.26,Completed,3,56-75
+P0038,Kavya Das,62,Female,Orthopedics,Diabetes,2025-06-21,2025-07-04,Emergency,22323.86,Completed,13,56-75
+P0039,Aarav Sharma,86,Male,Orthopedics,Skin Allergy,2024-10-30,2024-11-03,Elective,5838.82,No-Show,4,76+
+P0040,Aditya Das,10,Male,Neurology,Skin Allergy,2025-05-18,2025-05-20,Elective,66586.37,Completed,2,0-17
+P0041,Diya Das,56,Male,Pediatrics,Skin Allergy,2025-07-22,2025-08-02,Urgent,33654.97,Completed,11,56-75
+P0042,Aarav Reddy,78,Female,Cardiology,Fracture,2024-07-01,2024-07-05,Emergency,32187.24,Completed,4,76+
+P0043,Vihaan Reddy,67,Female,General Medicine,Pneumonia,2024-08-27,2024-09-03,Elective,41656.02,Completed,7,56-75
+P0044,Nisha Das,86,Male,Neurology,Pneumonia,2024-12-02,2024-12-10,Urgent,54348.62,Completed,8,76+
+P0045,Ishaan Rao,16,Male,General Medicine,Skin Allergy,2025-06-20,2025-06-21,Elective,9440.49,Completed,1,0-17
+P0046,Arjun Gupta,12,Female,Dermatology,Skin Allergy,2025-02-27,2025-03-01,Elective,51072.45,Cancelled,2,0-17
+P0047,Nisha Sharma,90,Male,Neurology,Hypertension,2025-08-03,2025-08-17,Elective,15802.82,Completed,14,76+
+P0048,Meera Iyer,9,Male,General Medicine,Pneumonia,2024-01-06,2024-01-15,Elective,42594.79,Completed,9,0-17
+P0049,Diya Nair,13,Female,Cardiology,Fracture,2025-11-10,2025-11-22,Urgent,66155.84,Completed,12,0-17
+P0050,Rohan Das,60,Male,Pediatrics,Asthma,2025-06-17,2025-06-22,Urgent,27755.74,Completed,5,56-75
+P0051,Nisha Rao,87,Female,Orthopedics,Diabetes,2024-04-17,2024-04-19,Urgent,79667.69,Cancelled,2,76+
+P0052,Diya Patel,66,Other,Cardiology,Heart Disease,2025-03-23,2025-03-30,Elective,11392.96,Cancelled,7,56-75
+P0053,Diya Iyer,80,Male,Pediatrics,Migraine,2025-04-10,2025-04-12,Urgent,70420.86,Completed,2,76+
+P0054,Ananya Iyer,2,Female,Pediatrics,Skin Allergy,2025-12-07,2025-12-14,Elective,10734.13,No-Show,7,0-17
+P0055,Ananya Nair,4,Female,Dermatology,Heart Disease,2025-10-03,2025-10-13,Elective,55785.44,Completed,10,0-17
+P0056,Aditya Sharma,90,Female,Orthopedics,Diabetes,2025-05-11,2025-05-24,Elective,18050.05,No-Show,13,76+
+P0057,Aarav Sharma,27,Female,Cardiology,Pneumonia,2025-04-24,2025-05-07,Elective,21419.16,Cancelled,13,18-35
+P0058,Rohan Das,55,Male,Cardiology,Pneumonia,2024-06-27,2024-06-28,Elective,71471.35,Completed,1,36-55
+P0059,Diya Singh,42,Male,Pediatrics,Migraine,2024-05-27,2024-05-29,Elective,14460.28,Completed,2,36-55
+P0060,Aarav Kumar,57,Male,Pediatrics,Skin Allergy,2024-02-08,2024-02-11,Elective,6050.78,Completed,3,56-75
+P0061,Aditya Iyer,1,Female,General Medicine,Asthma,2024-01-31,2024-02-04,Emergency,83332.27,Completed,4,0-17
+P0062,Ananya Singh,9,Male,Orthopedics,Diabetes,2025-01-31,2025-02-11,Elective,26662.11,Completed,11,0-17
+P0063,Sana Iyer,49,Female,Dermatology,Fracture,2025-05-25,2025-05-29,Urgent,41093.09,Completed,4,36-55
+P0064,Nisha Kumar,46,Female,Pediatrics,Fracture,2025-12-11,2025-12-13,Elective,54491.53,Completed,2,36-55
+P0065,Ishaan Gupta,14,Female,Pediatrics,Skin Allergy,2024-10-25,2024-11-06,Urgent,41090.08,Completed,12,0-17
+P0066,Vihaan Rao,4,Male,Pediatrics,Heart Disease,2024-03-10,2024-03-19,Elective,27903.88,Cancelled,9,0-17
+P0067,Meera Rao,31,Female,Pediatrics,Skin Allergy,2025-02-04,2025-02-07,Elective,75514.64,No-Show,3,18-35
+P0068,Rohan Rao,47,Male,Neurology,Asthma,2025-09-12,2025-09-20,Elective,42760.83,Completed,8,36-55
+P0069,Aditya Das,6,Female,Cardiology,Migraine,2024-02-22,2024-03-06,Emergency,27710.1,Completed,13,0-17
+P0070,Meera Das,31,Male,Orthopedics,Asthma,2025-10-21,2025-10-22,Emergency,51670.17,Completed,1,18-35
+P0071,Nisha Sharma,46,Male,Dermatology,Fracture,2024-09-23,2024-10-01,Elective,60401.43,Completed,8,36-55
+P0072,Vihaan Sharma,28,Female,General Medicine,Migraine,2025-11-06,2025-11-15,Emergency,15353.22,Cancelled,9,18-35
+P0073,Arjun Kumar,83,Other,Dermatology,Heart Disease,2025-12-23,2026-01-06,Urgent,34279.82,Completed,14,76+
+P0074,Aarav Iyer,13,Female,Dermatology,Diabetes,2025-09-01,2025-09-12,Emergency,77243.15,Completed,11,0-17
+P0075,Ananya Reddy,57,Male,Orthopedics,Heart Disease,2024-06-18,2024-06-21,Emergency,21846.23,Cancelled,3,56-75
+P0076,Arjun Singh,45,Male,General Medicine,Pneumonia,2025-09-15,2025-09-24,Emergency,32111.8,Completed,9,36-55
+P0077,Aditya Patel,80,Male,Orthopedics,Heart Disease,2024-09-04,2024-09-18,Urgent,77447.61,Completed,14,76+
+P0078,Vihaan Patel,77,Male,Dermatology,Migraine,2024-03-28,2024-04-09,Emergency,34779.13,No-Show,12,76+
+P0079,Ishaan Sharma,57,Female,Orthopedics,Asthma,2025-04-05,2025-04-11,Elective,38925.31,Completed,6,56-75
+P0080,Arjun Sharma,3,Female,Neurology,Heart Disease,2024-04-13,2024-04-22,Elective,83480.8,Completed,9,0-17
+P0081,Kavya Singh,80,Male,Dermatology,Asthma,2024-12-14,2024-12-28,Elective,73877.92,Completed,14,76+
+P0082,Kavya Iyer,87,Male,Dermatology,Heart Disease,2025-01-05,2025-01-16,Elective,83712.27,Completed,11,76+
+P0083,Rohan Singh,74,Female,Orthopedics,Asthma,2025-06-19,2025-07-03,Elective,42389.93,No-Show,14,56-75
+P0084,Ananya Gupta,4,Female,Cardiology,Pneumonia,2025-09-19,2025-09-26,Emergency,47881.05,Cancelled,7,0-17
+P0085,Kavya Kumar,24,Female,Cardiology,Skin Allergy,2025-11-06,2025-11-13,Emergency,57888.02,Completed,7,18-35
+P0086,Aarav Das,5,Male,Orthopedics,Pneumonia,2025-04-24,2025-05-05,Emergency,21083.69,Completed,11,0-17
+P0087,Aarav Gupta,22,Male,Pediatrics,Migraine,2025-09-18,2025-09-25,Urgent,76285.51,Completed,7,18-35
+P0088,Vihaan Das,3,Female,General Medicine,Pneumonia,2024-07-04,2024-07-08,Emergency,50791.74,Completed,4,0-17
+P0089,Aditya Das,11,Female,Neurology,Heart Disease,2024-07-19,2024-07-27,Elective,68920.54,No-Show,8,0-17
+P0090,Kavya Iyer,31,Female,Cardiology,Migraine,2025-04-10,2025-04-15,Elective,60023.56,Completed,5,18-35
+P0091,Aditya Kumar,6,Female,Orthopedics,Hypertension,2024-10-13,2024-10-20,Emergency,18365.25,Completed,7,0-17
+P0092,Nisha Singh,33,Female,Orthopedics,Fracture,2024-08-08,2024-08-15,Elective,64288.92,Completed,7,18-35
+P0093,Aditya Patel,89,Female,Neurology,Skin Allergy,2024-07-26,2024-07-31,Urgent,63483.55,Completed,5,76+
+P0094,Aarav Kumar,82,Female,Neurology,Asthma,2025-03-28,2025-04-07,Emergency,74505.25,Completed,10,76+
+P0095,Kavya Rao,6,Female,General Medicine,Pneumonia,2025-02-13,2025-02-17,Elective,57828.89,Cancelled,4,0-17
+P0096,Ananya Nair,43,Female,Neurology,Migraine,2025-05-05,2025-05-18,Emergency,56019.0,No-Show,13,36-55
+P0097,Meera Reddy,71,Male,Cardiology,Heart Disease,2025-01-09,2025-01-23,Emergency,22046.56,Completed,14,56-75
+P0098,Ananya Rao,10,Female,Cardiology,Hypertension,2025-12-19,2025-12-26,Emergency,33606.12,Completed,7,0-17
+P0099,Ishaan Gupta,81,Female,Neurology,Diabetes,2025-05-24,2025-05-31,Emergency,10857.88,Cancelled,7,76+
+P0100,Diya Rao,38,Female,Cardiology,Asthma,2024-04-28,2024-04-29,Urgent,66678.52,Cancelled,1,36-55
+P0101,Ananya Rao,48,Female,Neurology,Pneumonia,2024-07-09,2024-07-13,Emergency,29116.43,No-Show,4,36-55
+P0102,Meera Iyer,62,Male,Neurology,Diabetes,2024-12-18,2024-12-19,Emergency,13040.15,No-Show,1,56-75
+P0103,Ishaan Das,9,Female,Cardiology,Heart Disease,2024-01-07,2024-01-21,Emergency,49029.21,Completed,14,0-17
+P0104,Meera Sharma,56,Male,Pediatrics,Migraine,2025-05-16,2025-05-28,Emergency,66040.27,Cancelled,12,56-75
+P0105,Nisha Rao,27,Male,Orthopedics,Skin Allergy,2024-07-04,2024-07-08,Urgent,69398.81,Completed,4,18-35
+P0106,Diya Singh,89,Female,Pediatrics,Fracture,2025-02-04,2025-02-16,Emergency,8022.05,Completed,12,76+
+P0107,Aarav Nair,67,Male,Cardiology,Pneumonia,2024-09-09,2024-09-15,Elective,27982.29,Cancelled,6,56-75
+P0108,Ishaan Reddy,64,Female,General Medicine,Heart Disease,2024-04-17,2024-04-26,Emergency,43858.94,No-Show,9,56-75
+P0109,Aarav Rao,24,Male,Dermatology,Fracture,2024-01-03,2024-01-16,Elective,75011.76,Completed,13,18-35
+P0110,Ishaan Kumar,12,Female,Orthopedics,Migraine,2024-04-30,2024-05-09,Emergency,56912.36,Cancelled,9,0-17
+P0111,Sana Reddy,18,Male,Neurology,Pneumonia,2024-01-14,2024-01-15,Elective,47720.66,Completed,1,18-35
+P0112,Arjun Nair,23,Female,Neurology,Pneumonia,2025-07-02,2025-07-12,Elective,36509.24,Completed,10,18-35
+P0113,Kavya Patel,85,Female,Pediatrics,Skin Allergy,2024-01-10,2024-01-11,Elective,34483.1,Completed,1,76+
+P0114,Vihaan Gupta,9,Female,General Medicine,Diabetes,2024-12-08,2024-12-11,Elective,77700.66,Completed,3,0-17
+P0115,Rohan Singh,31,Female,Dermatology,Fracture,2024-12-08,2024-12-21,Elective,62549.85,Cancelled,13,18-35
+P0116,Meera Reddy,47,Male,General Medicine,Pneumonia,2025-11-24,2025-12-02,Elective,9838.52,Completed,8,36-55
+P0117,Aarav Kumar,39,Female,Dermatology,Pneumonia,2025-06-26,2025-07-03,Elective,34451.6,Completed,7,36-55
+P0118,Arjun Rao,65,Female,Cardiology,Migraine,2024-09-11,2024-09-20,Elective,40547.96,Completed,9,56-75
+P0119,Vihaan Nair,31,Female,Cardiology,Asthma,2024-10-02,2024-10-08,Emergency,81234.02,Completed,6,18-35
+P0120,Meera Nair,62,Male,Orthopedics,Asthma,2024-05-24,2024-05-26,Emergency,17011.47,Completed,2,56-75
+P0121,Ananya Reddy,6,Female,Cardiology,Hypertension,2024-12-07,2024-12-14,Elective,42874.8,Completed,7,0-17
+P0122,Diya Kumar,87,Male,Neurology,Skin Allergy,2024-06-19,2024-06-23,Elective,83711.48,No-Show,4,76+
+P0123,Aarav Iyer,32,Female,Cardiology,Diabetes,2025-11-26,2025-12-05,Emergency,72124.05,Completed,9,18-35
+P0124,Arjun Reddy,50,Female,Orthopedics,Diabetes,2024-10-20,2024-10-28,Elective,50283.03,Completed,8,36-55
+P0125,Vihaan Das,67,Male,Orthopedics,Hypertension,2024-08-04,2024-08-16,Emergency,80118.49,Completed,12,56-75
+P0126,Rohan Reddy,70,Female,Neurology,Pneumonia,2024-06-19,2024-07-02,Emergency,36032.92,Completed,13,56-75
+P0127,Rohan Reddy,17,Male,Dermatology,Heart Disease,2024-06-28,2024-07-11,Urgent,22241.93,Completed,13,0-17
+P0128,Aarav Gupta,31,Male,Cardiology,Pneumonia,2024-08-04,2024-08-07,Urgent,42465.76,Completed,3,18-35
+P0129,Meera Patel,36,Female,Cardiology,Diabetes,2025-01-26,2025-02-07,Urgent,81092.66,Completed,12,36-55
+P0130,Nisha Kumar,86,Female,Dermatology,Hypertension,2024-09-28,2024-10-06,Emergency,78056.84,Completed,8,76+
+P0131,Meera Gupta,83,Male,Orthopedics,Heart Disease,2025-03-19,2025-03-21,Elective,69828.71,Completed,2,76+
+P0132,Aditya Reddy,17,Male,General Medicine,Asthma,2024-09-27,2024-10-04,Emergency,30090.71,Cancelled,7,0-17
+P0133,Kavya Singh,60,Female,General Medicine,Diabetes,2025-03-30,2025-03-31,Urgent,54857.64,Completed,1,56-75
+P0134,Ananya Kumar,84,Female,Orthopedics,Fracture,2025-02-07,2025-02-21,Emergency,14219.28,Completed,14,76+
+P0135,Nisha Singh,45,Male,Neurology,Heart Disease,2024-10-13,2024-10-16,Elective,51574.56,Completed,3,36-55
+P0136,Arjun Patel,42,Female,Pediatrics,Heart Disease,2025-03-24,2025-04-07,Elective,4861.19,Completed,14,36-55
+P0137,Rohan Kumar,27,Male,Dermatology,Pneumonia,2025-10-13,2025-10-24,Emergency,80619.22,Completed,11,18-35
+P0138,Vihaan Iyer,60,Male,Cardiology,Heart Disease,2025-06-20,2025-07-01,Urgent,77241.71,Completed,11,56-75
+P0139,Vihaan Singh,18,Female,Orthopedics,Asthma,2025-04-17,2025-04-23,Emergency,57235.41,Completed,6,18-35
+P0140,Ananya Sharma,12,Female,General Medicine,Diabetes,2025-06-19,2025-06-29,Elective,73362.64,Completed,10,0-17
+P0141,Diya Das,83,Female,Neurology,Asthma,2025-05-02,2025-05-05,Elective,77512.3,Completed,3,76+
+P0142,Arjun Nair,26,Male,Pediatrics,Migraine,2025-12-02,2025-12-10,Emergency,53727.43,Completed,8,18-35
+P0143,Vihaan Iyer,65,Female,General Medicine,Migraine,2025-12-13,2025-12-21,Elective,52453.99,Completed,8,56-75
+P0144,Aditya Das,37,Female,Dermatology,Migraine,2024-05-08,2024-05-22,Urgent,54288.91,Completed,14,36-55
+P0145,Aditya Gupta,73,Male,Dermatology,Skin Allergy,2024-06-27,2024-07-03,Elective,65349.71,Completed,6,56-75
+P0146,Sana Iyer,89,Female,Pediatrics,Heart Disease,2024-03-17,2024-03-24,Emergency,23027.0,Completed,7,76+
+P0147,Ishaan Singh,33,Male,General Medicine,Migraine,2024-10-26,2024-10-31,Emergency,29566.85,Cancelled,5,18-35
+P0148,Ishaan Reddy,16,Male,Pediatrics,Hypertension,2024-04-08,2024-04-20,Urgent,84883.89,Completed,12,0-17
+P0149,Meera Iyer,86,Male,Pediatrics,Asthma,2024-04-22,2024-04-23,Emergency,13022.79,Cancelled,1,76+
+P0150,Meera Das,89,Male,Orthopedics,Hypertension,2024-07-01,2024-07-05,Elective,16225.76,Completed,4,76+
+P0151,Arjun Kumar,46,Male,General Medicine,Hypertension,2025-02-07,2025-02-11,Elective,44624.36,Completed,4,36-55
+P0152,Diya Gupta,90,Female,Neurology,Fracture,2025-05-13,2025-05-24,Urgent,5793.5,Completed,11,76+
+P0153,Kavya Singh,69,Male,General Medicine,Skin Allergy,2024-09-14,2024-09-19,Emergency,64026.54,Cancelled,5,56-75
+P0154,Ishaan Das,38,Female,Pediatrics,Skin Allergy,2024-05-02,2024-05-09,Emergency,14319.38,Completed,7,36-55
+P0155,Aarav Kumar,26,Female,Cardiology,Pneumonia,2024-02-19,2024-02-27,Emergency,55963.51,Cancelled,8,18-35
+P0156,Aarav Reddy,70,Male,Neurology,Pneumonia,2024-09-06,2024-09-09,Urgent,69903.19,Completed,3,56-75
+P0157,Rohan Rao,39,Male,Neurology,Diabetes,2024-10-14,2024-10-22,Elective,40300.75,Completed,8,36-55
+P0158,Sana Kumar,46,Male,Dermatology,Hypertension,2024-10-27,2024-10-31,Emergency,16220.33,Completed,4,36-55
+P0159,Vihaan Singh,4,Female,Dermatology,Skin Allergy,2025-08-23,2025-08-24,Urgent,34308.67,Cancelled,1,0-17
+P0160,Nisha Das,59,Female,Pediatrics,Diabetes,2025-11-26,2025-12-10,Elective,25638.48,Completed,14,56-75
+P0161,Arjun Patel,1,Male,General Medicine,Fracture,2025-02-17,2025-02-28,Emergency,51730.13,Completed,11,0-17
+P0162,Ananya Iyer,3,Male,Cardiology,Pneumonia,2025-03-28,2025-04-01,Urgent,33678.35,Completed,4,0-17
+P0163,Ananya Iyer,12,Male,Pediatrics,Pneumonia,2025-01-16,2025-01-19,Emergency,19225.14,Cancelled,3,0-17
+P0164,Kavya Reddy,6,Male,Cardiology,Fracture,2025-07-18,2025-07-28,Urgent,79617.75,Completed,10,0-17
+P0165,Sana Iyer,31,Male,Neurology,Hypertension,2024-06-06,2024-06-13,Emergency,18783.26,Completed,7,18-35
+P0166,Aarav Reddy,20,Male,Neurology,Asthma,2025-01-15,2025-01-18,Urgent,6115.08,Completed,3,18-35
+P0167,Sana Iyer,31,Male,Neurology,Hypertension,2024-07-12,2024-07-26,Emergency,10468.15,Completed,14,18-35
+P0168,Vihaan Reddy,84,Male,Dermatology,Pneumonia,2024-12-01,2024-12-10,Elective,45426.05,No-Show,9,76+
+P0169,Vihaan Sharma,40,Male,Neurology,Hypertension,2024-02-02,2024-02-05,Elective,15723.49,No-Show,3,36-55
+P0170,Arjun Iyer,52,Male,Dermatology,Fracture,2024-08-26,2024-09-02,Urgent,50326.85,Completed,7,36-55
+P0171,Ishaan Gupta,59,Male,Cardiology,Hypertension,2024-08-22,2024-08-26,Urgent,35623.89,Completed,4,56-75
+P0172,Vihaan Gupta,54,Male,General Medicine,Fracture,2025-08-07,2025-08-16,Emergency,39162.38,Completed,9,36-55
+P0173,Sana Patel,35,Female,Pediatrics,Skin Allergy,2024-12-03,2024-12-08,Urgent,9402.42,Completed,5,18-35
+P0174,Nisha Patel,32,Female,General Medicine,Migraine,2024-12-31,2025-01-11,Elective,22994.77,Cancelled,11,18-35
+P0175,Sana Reddy,88,Female,General Medicine,Heart Disease,2025-11-08,2025-11-11,Urgent,78645.68,Completed,3,76+
+P0176,Sana Sharma,86,Male,Dermatology,Migraine,2025-12-15,2025-12-16,Emergency,63578.91,Cancelled,1,76+
+P0177,Meera Iyer,22,Male,Cardiology,Skin Allergy,2024-12-28,2024-12-31,Elective,32650.56,Completed,3,18-35
+P0178,Rohan Reddy,30,Male,Cardiology,Fracture,2024-02-12,2024-02-16,Urgent,82112.23,No-Show,4,18-35
+P0179,Ishaan Gupta,72,Male,Pediatrics,Migraine,2025-09-16,2025-09-28,Emergency,69215.4,Completed,12,56-75
+P0180,Sana Gupta,34,Male,Dermatology,Fracture,2024-06-27,2024-07-05,Urgent,36371.21,Completed,8,18-35
+P0181,Aditya Sharma,80,Female,Neurology,Heart Disease,2025-08-03,2025-08-07,Emergency,44958.2,Completed,4,76+
+P0182,Arjun Reddy,79,Male,Cardiology,Fracture,2024-11-12,2024-11-22,Elective,4847.93,Completed,10,76+
+P0183,Ishaan Iyer,87,Female,Cardiology,Fracture,2025-01-16,2025-01-30,Emergency,80601.2,Completed,14,76+
+P0184,Vihaan Gupta,31,Female,Pediatrics,Heart Disease,2024-06-12,2024-06-24,Elective,54458.58,Completed,12,18-35
+P0185,Aarav Kumar,13,Other,Pediatrics,Fracture,2024-11-10,2024-11-16,Emergency,60434.05,Completed,6,0-17
+P0186,Vihaan Sharma,87,Male,General Medicine,Pneumonia,2025-01-16,2025-01-29,Emergency,6495.33,Cancelled,13,76+
+P0187,Arjun Sharma,85,Male,Dermatology,Heart Disease,2024-04-23,2024-05-04,Urgent,6770.28,No-Show,11,76+
+P0188,Kavya Reddy,36,Female,Neurology,Skin Allergy,2024-07-29,2024-08-03,Emergency,73919.8,Completed,5,36-55
+P0189,Nisha Singh,49,Male,Dermatology,Heart Disease,2025-08-28,2025-08-30,Elective,47063.92,Completed,2,36-55
+P0190,Ishaan Gupta,12,Male,General Medicine,Fracture,2025-12-05,2025-12-18,Urgent,33759.51,Completed,13,0-17
+P0191,Diya Nair,18,Male,Cardiology,Heart Disease,2024-10-12,2024-10-14,Elective,52620.45,Completed,2,18-35
+P0192,Aditya Kumar,41,Female,General Medicine,Diabetes,2024-08-18,2024-08-21,Urgent,79670.77,No-Show,3,36-55
+P0193,Aarav Patel,4,Female,Cardiology,Diabetes,2024-06-21,2024-06-29,Urgent,77689.47,Completed,8,0-17
+P0194,Kavya Kumar,18,Male,Dermatology,Migraine,2025-04-26,2025-05-05,Elective,80728.4,Completed,9,18-35
+P0195,Ishaan Iyer,11,Male,Orthopedics,Pneumonia,2024-03-07,2024-03-14,Elective,46629.8,Completed,7,0-17
+P0196,Ishaan Singh,35,Male,Cardiology,Fracture,2025-03-26,2025-03-31,Emergency,61779.22,Completed,5,18-35
+P0197,Ishaan Das,65,Male,Cardiology,Migraine,2025-11-14,2025-11-25,Urgent,37961.74,No-Show,11,56-75
+P0198,Arjun Iyer,47,Female,Dermatology,Hypertension,2024-03-13,2024-03-20,Urgent,20535.31,Completed,7,36-55
+P0199,Nisha Sharma,56,Male,Orthopedics,Asthma,2024-02-07,2024-02-16,Emergency,70154.83,Completed,9,56-75
+P0200,Aditya Iyer,43,Male,Neurology,Pneumonia,2025-06-29,2025-07-10,Elective,30530.75,Completed,11,36-55
+P0201,Nisha Nair,71,Female,Orthopedics,Heart Disease,2025-05-05,2025-05-19,Urgent,63003.85,Completed,14,56-75
+P0202,Sana Nair,74,Female,Orthopedics,Diabetes,2025-01-23,2025-01-27,Elective,63897.03,Cancelled,4,56-75
+P0203,Diya Sharma,66,Female,Dermatology,Asthma,2024-07-17,2024-07-25,Emergency,45704.18,Cancelled,8,56-75
+P0204,Ishaan Nair,18,Female,General Medicine,Asthma,2025-06-15,2025-06-26,Urgent,13810.07,Completed,11,18-35
+P0205,Diya Nair,23,Male,Pediatrics,Diabetes,2024-08-13,2024-08-19,Urgent,66814.63,Completed,6,18-35
+P0206,Ishaan Iyer,7,Male,Neurology,Diabetes,2024-03-20,2024-04-01,Urgent,16225.69,Completed,12,0-17
+P0207,Ishaan Gupta,31,Female,General Medicine,Diabetes,2024-10-13,2024-10-24,Emergency,38141.61,Completed,11,18-35
+P0208,Aditya Kumar,25,Male,Cardiology,Skin Allergy,2025-09-20,2025-09-26,Urgent,55190.37,Cancelled,6,18-35
+P0209,Sana Iyer,57,Male,Dermatology,Migraine,2025-12-30,2026-01-06,Urgent,8276.36,Completed,7,56-75
+P0210,Meera Iyer,72,Female,Orthopedics,Migraine,2025-02-27,2025-03-06,Urgent,71357.19,Completed,7,56-75
+P0211,Kavya Sharma,65,Other,Dermatology,Heart Disease,2024-06-13,2024-06-16,Elective,27748.05,Completed,3,56-75
+P0212,Kavya Singh,79,Male,Orthopedics,Asthma,2025-06-30,2025-07-04,Urgent,26241.02,Completed,4,76+
+P0213,Aarav Singh,21,Female,Dermatology,Hypertension,2024-05-22,2024-06-02,Elective,17525.42,Completed,11,18-35
+P0214,Nisha Kumar,76,Male,General Medicine,Diabetes,2024-06-13,2024-06-25,Elective,69508.57,Completed,12,76+
+P0215,Nisha Rao,87,Female,Neurology,Skin Allergy,2024-07-20,2024-07-25,Emergency,66278.56,Completed,5,76+
+P0216,Rohan Das,39,Female,General Medicine,Hypertension,2025-02-26,2025-03-04,Urgent,84505.49,Completed,6,36-55
+P0217,Arjun Nair,19,Female,General Medicine,Diabetes,2024-05-31,2024-06-13,Elective,32523.86,Completed,13,18-35
+P0218,Arjun Iyer,36,Female,General Medicine,Pneumonia,2024-05-06,2024-05-09,Elective,59148.56,No-Show,3,36-55
+P0219,Vihaan Kumar,15,Female,Dermatology,Skin Allergy,2024-10-27,2024-11-06,Elective,9665.3,Completed,10,0-17
+P0220,Ishaan Reddy,66,Female,Neurology,Asthma,2024-04-05,2024-04-08,Elective,77285.01,Cancelled,3,56-75
+P0221,Ananya Reddy,58,Female,Neurology,Hypertension,2024-07-13,2024-07-22,Urgent,20261.57,Cancelled,9,56-75
+P0222,Ananya Sharma,85,Female,General Medicine,Heart Disease,2025-04-06,2025-04-12,Elective,19113.02,No-Show,6,76+
+P0223,Aditya Sharma,56,Female,Neurology,Pneumonia,2025-09-13,2025-09-17,Emergency,53179.52,Completed,4,56-75
+P0224,Diya Nair,79,Male,Cardiology,Heart Disease,2025-03-15,2025-03-17,Urgent,74702.62,Completed,2,76+
+P0225,Kavya Reddy,89,Female,General Medicine,Fracture,2025-06-27,2025-06-28,Emergency,43490.06,Completed,1,76+
+P0226,Aditya Patel,11,Male,Dermatology,Skin Allergy,2025-01-03,2025-01-12,Emergency,62999.69,Completed,9,0-17
+P0227,Ishaan Patel,23,Male,General Medicine,Hypertension,2025-01-16,2025-01-28,Elective,83679.47,Completed,12,18-35
+P0228,Sana Iyer,65,Other,Neurology,Hypertension,2024-09-16,2024-09-25,Urgent,74607.51,Completed,9,56-75
+P0229,Vihaan Singh,47,Female,Dermatology,Pneumonia,2025-07-29,2025-08-07,Elective,29627.52,Completed,9,36-55
+P0230,Nisha Das,28,Female,Orthopedics,Diabetes,2024-08-02,2024-08-12,Elective,48554.19,Completed,10,18-35
+P0231,Vihaan Das,43,Female,Dermatology,Pneumonia,2024-02-10,2024-02-17,Elective,5748.54,Completed,7,36-55
+P0232,Arjun Das,36,Male,General Medicine,Skin Allergy,2025-01-28,2025-02-01,Emergency,45862.95,Completed,4,36-55
+P0233,Ishaan Iyer,72,Male,Cardiology,Fracture,2024-06-28,2024-07-10,Elective,63623.56,Completed,12,56-75
+P0234,Diya Iyer,64,Male,Neurology,Diabetes,2024-03-16,2024-03-23,Elective,69281.32,Completed,7,56-75
+P0235,Diya Kumar,88,Male,Dermatology,Heart Disease,2025-02-26,2025-02-28,Emergency,15622.75,Completed,2,76+
+P0236,Ishaan Reddy,83,Female,Cardiology,Skin Allergy,2024-04-07,2024-04-09,Emergency,12567.26,Cancelled,2,76+
+P0237,Kavya Sharma,67,Male,Pediatrics,Asthma,2025-02-27,2025-03-01,Urgent,61014.6,Completed,2,56-75
+P0238,Ishaan Iyer,58,Female,Orthopedics,Pneumonia,2025-05-29,2025-06-03,Emergency,14319.88,Completed,5,56-75
+P0239,Ananya Gupta,72,Male,General Medicine,Skin Allergy,2025-09-06,2025-09-16,Elective,27190.07,Completed,10,56-75
+P0240,Sana Gupta,7,Female,Dermatology,Migraine,2024-11-26,2024-12-06,Emergency,47782.85,Completed,10,0-17
+P0241,Sana Gupta,41,Male,Cardiology,Migraine,2025-03-21,2025-03-24,Elective,7684.89,Completed,3,36-55
+P0242,Meera Sharma,61,Female,Neurology,Fracture,2024-02-07,2024-02-13,Elective,21294.68,Cancelled,6,56-75
+P0243,Kavya Gupta,42,Male,Orthopedics,Hypertension,2025-02-02,2025-02-03,Elective,42566.35,Completed,1,36-55
+P0244,Nisha Nair,56,Female,Orthopedics,Migraine,2025-04-13,2025-04-22,Urgent,78460.7,Completed,9,56-75
+P0245,Nisha Rao,51,Female,Orthopedics,Fracture,2024-12-07,2024-12-21,Emergency,43824.73,Completed,14,36-55
+P0246,Arjun Nair,20,Female,Neurology,Migraine,2024-09-24,2024-10-05,Emergency,80079.87,Completed,11,18-35
+P0247,Ananya Patel,37,Female,Pediatrics,Asthma,2025-04-02,2025-04-05,Emergency,77133.62,Completed,3,36-55
+P0248,Meera Das,69,Other,General Medicine,Diabetes,2024-04-24,2024-05-05,Emergency,22411.16,Completed,11,56-75
+P0249,Nisha Sharma,58,Male,Dermatology,Asthma,2025-03-01,2025-03-12,Elective,79399.94,Completed,11,56-75
+P0250,Rohan Das,58,Female,Dermatology,Fracture,2024-10-03,2024-10-11,Elective,83751.4,Cancelled,8,56-75
+P0251,Ananya Sharma,53,Male,Neurology,Hypertension,2025-08-05,2025-08-19,Urgent,54661.97,Completed,14,36-55
+P0252,Kavya Patel,51,Female,Pediatrics,Diabetes,2025-05-10,2025-05-21,Emergency,72518.49,Completed,11,36-55
+P0253,Kavya Gupta,6,Female,Pediatrics,Skin Allergy,2024-06-15,2024-06-17,Emergency,56265.38,Completed,2,0-17
+P0254,Aarav Sharma,29,Male,General Medicine,Hypertension,2025-05-16,2025-05-17,Elective,14475.66,Completed,1,18-35
+P0255,Meera Patel,21,Male,Cardiology,Heart Disease,2024-11-20,2024-11-30,Emergency,16413.45,Cancelled,10,18-35
+P0256,Rohan Reddy,81,Female,General Medicine,Heart Disease,2024-09-03,2024-09-11,Elective,51552.14,No-Show,8,76+
+P0257,Ananya Gupta,79,Female,Orthopedics,Heart Disease,2024-12-26,2025-01-03,Emergency,30909.74,Completed,8,76+
+P0258,Ananya Iyer,21,Male,Pediatrics,Migraine,2024-09-19,2024-09-20,Elective,69178.4,Completed,1,18-35
+P0259,Meera Singh,5,Female,Pediatrics,Diabetes,2024-03-16,2024-03-29,Emergency,39483.68,Completed,13,0-17
+P0260,Diya Das,4,Male,Orthopedics,Diabetes,2024-03-01,2024-03-04,Elective,2991.39,No-Show,3,0-17
+P0261,Aarav Das,47,Male,General Medicine,Diabetes,2025-11-25,2025-12-03,Elective,47452.01,Completed,8,36-55
+P0262,Aarav Singh,82,Male,Orthopedics,Fracture,2024-02-18,2024-03-01,Urgent,14323.91,Completed,12,76+
+P0263,Rohan Reddy,64,Female,Dermatology,Heart Disease,2024-02-24,2024-03-05,Emergency,82449.79,Completed,10,56-75
+P0264,Nisha Reddy,46,Female,General Medicine,Fracture,2024-01-18,2024-01-24,Elective,62801.22,Completed,6,36-55
+P0265,Vihaan Reddy,46,Female,Dermatology,Migraine,2025-09-19,2025-09-29,Elective,23034.15,Completed,10,36-55
+P0266,Arjun Reddy,56,Female,General Medicine,Heart Disease,2025-04-15,2025-04-29,Emergency,7448.91,Completed,14,56-75
+P0267,Ananya Rao,68,Male,Orthopedics,Heart Disease,2025-07-04,2025-07-06,Elective,38773.52,No-Show,2,56-75
+P0268,Ishaan Reddy,47,Male,General Medicine,Fracture,2024-07-02,2024-07-12,Emergency,14249.63,Completed,10,36-55
+P0269,Ananya Iyer,12,Female,Cardiology,Heart Disease,2024-02-04,2024-02-12,Urgent,24849.63,Completed,8,0-17
+P0270,Ananya Patel,38,Male,General Medicine,Hypertension,2025-05-15,2025-05-24,Emergency,22232.57,Completed,9,36-55
+P0271,Kavya Sharma,30,Male,Orthopedics,Diabetes,2024-10-14,2024-10-25,Emergency,44513.64,Completed,11,18-35
+P0272,Rohan Reddy,46,Male,Dermatology,Skin Allergy,2025-09-15,2025-09-21,Emergency,51714.63,Completed,6,36-55
+P0273,Kavya Rao,82,Male,Pediatrics,Skin Allergy,2024-07-26,2024-08-06,Emergency,38652.3,Completed,11,76+
+P0274,Kavya Patel,89,Other,Neurology,Hypertension,2025-01-26,2025-01-29,Urgent,71861.66,Completed,3,76+
+P0275,Nisha Kumar,1,Female,Orthopedics,Diabetes,2024-12-16,2024-12-19,Elective,23695.09,Completed,3,0-17
+P0276,Arjun Iyer,5,Male,General Medicine,Migraine,2024-02-03,2024-02-05,Elective,23112.78,Completed,2,0-17
+P0277,Meera Reddy,46,Male,Neurology,Pneumonia,2025-09-19,2025-09-22,Urgent,83040.01,Completed,3,36-55
+P0278,Ishaan Sharma,36,Female,Pediatrics,Diabetes,2025-05-30,2025-06-04,Elective,16640.34,Completed,5,36-55
+P0279,Vihaan Iyer,34,Male,Orthopedics,Fracture,2024-07-11,2024-07-19,Urgent,72694.0,Completed,8,18-35
+P0280,Aarav Gupta,42,Female,General Medicine,Hypertension,2024-07-13,2024-07-16,Urgent,11848.83,Completed,3,36-55
+P0281,Diya Kumar,62,Male,General Medicine,Diabetes,2025-06-29,2025-07-04,Elective,61084.48,No-Show,5,56-75
+P0282,Arjun Reddy,55,Male,General Medicine,Migraine,2024-12-22,2024-12-27,Emergency,52694.64,Completed,5,36-55
+P0283,Ananya Kumar,7,Female,Cardiology,Pneumonia,2025-11-08,2025-11-17,Emergency,4239.63,Completed,9,0-17
+P0284,Aditya Patel,22,Female,Dermatology,Asthma,2024-07-18,2024-07-21,Emergency,8992.56,Completed,3,18-35
+P0285,Kavya Rao,21,Male,Dermatology,Hypertension,2024-05-27,2024-06-01,Urgent,27767.56,Completed,5,18-35
+P0286,Rohan Das,46,Male,Neurology,Fracture,2024-02-19,2024-03-01,Elective,68834.29,Completed,11,36-55
+P0287,Diya Gupta,7,Male,Dermatology,Hypertension,2025-11-09,2025-11-16,Elective,4353.98,Completed,7,0-17
+P0288,Kavya Singh,9,Male,Orthopedics,Hypertension,2025-06-23,2025-07-05,Emergency,36083.82,Completed,12,0-17
+P0289,Ananya Gupta,60,Female,Orthopedics,Hypertension,2024-11-23,2024-11-30,Emergency,76127.55,Completed,7,56-75
+P0290,Rohan Rao,80,Female,Orthopedics,Asthma,2025-07-06,2025-07-11,Urgent,14175.44,Completed,5,76+
+P0291,Vihaan Iyer,55,Female,General Medicine,Heart Disease,2025-02-17,2025-02-25,Elective,82294.02,Cancelled,8,36-55
+P0292,Nisha Rao,88,Female,Neurology,Pneumonia,2024-05-01,2024-05-03,Urgent,23498.02,No-Show,2,76+
+P0293,Arjun Patel,85,Female,General Medicine,Asthma,2024-03-25,2024-03-30,Elective,7138.53,Completed,5,76+
+P0294,Aarav Singh,54,Female,Orthopedics,Skin Allergy,2024-08-03,2024-08-07,Elective,17028.86,Completed,4,36-55
+P0295,Rohan Iyer,11,Female,Orthopedics,Heart Disease,2025-03-04,2025-03-09,Elective,39521.9,Cancelled,5,0-17
+P0296,Kavya Gupta,10,Female,Dermatology,Hypertension,2024-07-06,2024-07-13,Elective,80615.67,Completed,7,0-17
+P0297,Meera Nair,30,Female,Orthopedics,Migraine,2024-09-16,2024-09-26,Emergency,60390.25,Completed,10,18-35
+P0298,Diya Singh,81,Female,Pediatrics,Heart Disease,2025-03-07,2025-03-08,Emergency,80812.59,Completed,1,76+
+P0299,Diya Das,37,Female,Neurology,Pneumonia,2025-10-01,2025-10-08,Emergency,6562.67,Completed,7,36-55
+P0300,Sana Patel,49,Female,General Medicine,Asthma,2025-01-31,2025-02-04,Elective,33910.85,Completed,4,36-55
+P0301,Kavya Sharma,63,Male,Orthopedics,Asthma,2025-01-24,2025-02-07,Urgent,77468.1,Cancelled,14,56-75
+P0302,Rohan Iyer,87,Male,Pediatrics,Skin Allergy,2024-09-13,2024-09-14,Urgent,9247.59,Completed,1,76+
+P0303,Kavya Sharma,3,Male,Pediatrics,Pneumonia,2024-04-02,2024-04-12,Elective,52638.68,Completed,10,0-17
+P0304,Arjun Das,79,Female,Cardiology,Migraine,2025-03-07,2025-03-19,Emergency,73338.88,Completed,12,76+
+P0305,Ishaan Das,44,Male,Orthopedics,Asthma,2024-11-02,2024-11-03,Emergency,75650.4,Completed,1,36-55
+P0306,Ananya Kumar,19,Male,Cardiology,Heart Disease,2024-03-01,2024-03-04,Elective,27186.98,Completed,3,18-35
+P0307,Rohan Singh,63,Female,Cardiology,Skin Allergy,2024-01-29,2024-01-31,Elective,64668.0,Completed,2,56-75
+P0308,Aditya Iyer,66,Female,General Medicine,Migraine,2024-06-24,2024-07-01,Urgent,51447.02,Cancelled,7,56-75
+P0309,Aarav Patel,56,Female,Orthopedics,Pneumonia,2025-12-27,2026-01-08,Emergency,16073.85,Completed,12,56-75
+P0310,Sana Gupta,32,Female,Dermatology,Hypertension,2025-08-24,2025-08-31,Urgent,8203.16,Completed,7,18-35
+P0311,Ishaan Reddy,36,Male,Neurology,Fracture,2025-12-20,2025-12-25,Urgent,32957.4,Cancelled,5,36-55
+P0312,Rohan Iyer,45,Male,Neurology,Pneumonia,2024-08-12,2024-08-14,Urgent,48906.76,Completed,2,36-55
+P0313,Aarav Rao,30,Female,General Medicine,Hypertension,2024-05-04,2024-05-14,Emergency,73522.74,Cancelled,10,18-35
+P0314,Ananya Sharma,66,Female,Pediatrics,Pneumonia,2024-02-25,2024-02-27,Emergency,47280.82,Completed,2,56-75
+P0315,Meera Sharma,26,Other,Pediatrics,Fracture,2025-08-03,2025-08-16,Elective,5821.1,Completed,13,18-35
+P0316,Diya Singh,14,Male,General Medicine,Asthma,2024-03-12,2024-03-25,Urgent,32109.52,Completed,13,0-17
+P0317,Ananya Singh,24,Female,Neurology,Pneumonia,2024-12-03,2024-12-09,Emergency,74320.71,Completed,6,18-35
+P0318,Meera Singh,33,Male,Cardiology,Diabetes,2025-02-23,2025-02-25,Emergency,2219.54,Completed,2,18-35
+P0319,Nisha Kumar,27,Male,Cardiology,Hypertension,2025-07-10,2025-07-13,Urgent,64632.29,Completed,3,18-35
+P0320,Ananya Rao,7,Other,Dermatology,Asthma,2025-02-13,2025-02-14,Emergency,11847.81,Completed,1,0-17
+P0321,Kavya Singh,56,Male,General Medicine,Fracture,2025-03-11,2025-03-15,Emergency,47915.76,Completed,4,56-75
+P0322,Arjun Gupta,73,Male,Dermatology,Skin Allergy,2025-09-29,2025-10-04,Urgent,46376.04,Completed,5,56-75
+P0323,Ishaan Gupta,32,Female,Pediatrics,Pneumonia,2024-03-19,2024-03-25,Emergency,18031.39,Completed,6,18-35
+P0324,Diya Gupta,84,Male,Cardiology,Hypertension,2025-09-03,2025-09-05,Elective,54240.98,Completed,2,76+
+P0325,Rohan Das,6,Female,Pediatrics,Skin Allergy,2025-08-27,2025-09-09,Elective,50558.07,Completed,13,0-17
+P0326,Rohan Nair,63,Other,Orthopedics,Diabetes,2024-10-28,2024-11-04,Emergency,46543.05,Completed,7,56-75
+P0327,Aarav Iyer,76,Male,Orthopedics,Pneumonia,2025-02-21,2025-02-22,Elective,61638.04,Completed,1,76+
+P0328,Kavya Singh,53,Male,Cardiology,Migraine,2024-07-27,2024-08-08,Emergency,24308.57,Completed,12,36-55
+P0329,Rohan Patel,88,Male,Cardiology,Diabetes,2025-09-29,2025-10-07,Elective,70591.31,Completed,8,76+
+P0330,Ananya Patel,20,Female,Dermatology,Pneumonia,2025-12-02,2025-12-11,Elective,44899.43,Completed,9,18-35
+P0331,Diya Patel,30,Female,Neurology,Skin Allergy,2024-02-06,2024-02-17,Urgent,21109.15,Completed,11,18-35
+P0332,Aarav Das,85,Female,Dermatology,Pneumonia,2024-06-13,2024-06-18,Elective,10753.53,Completed,5,76+
+P0333,Vihaan Reddy,82,Male,Cardiology,Skin Allergy,2025-12-01,2025-12-04,Urgent,47613.14,Completed,3,76+
+P0334,Rohan Iyer,80,Female,Pediatrics,Heart Disease,2025-06-29,2025-07-11,Elective,70734.07,Completed,12,76+
+P0335,Nisha Singh,77,Male,Dermatology,Pneumonia,2024-02-08,2024-02-17,Urgent,43824.73,Completed,9,76+
+P0336,Rohan Kumar,58,Male,Orthopedics,Diabetes,2024-07-04,2024-07-06,Emergency,47309.27,Completed,2,56-75
+P0337,Arjun Das,32,Male,Orthopedics,Asthma,2024-04-29,2024-05-05,Emergency,77771.71,Cancelled,6,18-35
+P0338,Ananya Singh,83,Male,Pediatrics,Heart Disease,2025-11-22,2025-12-04,Elective,2876.26,No-Show,12,76+
+P0339,Kavya Reddy,82,Female,Orthopedics,Pneumonia,2025-03-03,2025-03-06,Urgent,37988.61,Completed,3,76+
+P0340,Diya Rao,46,Female,Cardiology,Skin Allergy,2025-08-29,2025-09-02,Emergency,28192.07,Completed,4,36-55
+P0341,Meera Reddy,50,Male,Pediatrics,Asthma,2025-01-31,2025-02-04,Elective,3590.86,Completed,4,36-55
+P0342,Aditya Sharma,26,Male,Pediatrics,Heart Disease,2024-07-05,2024-07-12,Elective,44633.97,Completed,7,18-35
+P0343,Aarav Nair,30,Male,Cardiology,Hypertension,2024-10-16,2024-10-23,Emergency,48058.22,Completed,7,18-35
+P0344,Vihaan Rao,90,Male,Neurology,Heart Disease,2024-12-13,2024-12-25,Elective,11711.18,No-Show,12,76+
+P0345,Aditya Patel,35,Female,Cardiology,Asthma,2024-01-19,2024-01-24,Urgent,29419.0,Completed,5,18-35
+P0346,Diya Iyer,1,Male,Pediatrics,Skin Allergy,2024-05-26,2024-06-02,Elective,11888.27,Completed,7,0-17
+P0347,Diya Patel,66,Male,Orthopedics,Migraine,2025-10-28,2025-11-04,Urgent,57227.64,Completed,7,56-75
+P0348,Meera Sharma,86,Female,Orthopedics,Migraine,2025-05-30,2025-06-10,Emergency,57115.37,Completed,11,76+
+P0349,Kavya Rao,28,Male,Orthopedics,Hypertension,2025-10-09,2025-10-22,Urgent,17989.75,Cancelled,13,18-35
+P0350,Aditya Gupta,25,Male,Dermatology,Skin Allergy,2025-02-11,2025-02-23,Emergency,79307.33,Completed,12,18-35
+P0351,Arjun Patel,14,Female,Orthopedics,Heart Disease,2024-11-04,2024-11-14,Emergency,42963.17,Cancelled,10,0-17
+P0352,Rohan Rao,22,Female,Neurology,Fracture,2025-01-31,2025-02-09,Emergency,70215.15,Completed,9,18-35
+P0353,Kavya Gupta,65,Female,Pediatrics,Asthma,2025-06-07,2025-06-19,Elective,62405.77,Cancelled,12,56-75
+P0354,Ishaan Das,27,Other,Neurology,Fracture,2024-01-04,2024-01-14,Elective,63672.41,Completed,10,18-35
+P0355,Vihaan Iyer,82,Female,Pediatrics,Pneumonia,2025-11-07,2025-11-10,Elective,34612.15,Completed,3,76+
+P0356,Ishaan Iyer,21,Male,Orthopedics,Skin Allergy,2025-02-16,2025-02-20,Emergency,49497.53,Completed,4,18-35
+P0357,Meera Kumar,28,Female,Orthopedics,Asthma,2025-03-24,2025-04-01,Urgent,40924.06,Cancelled,8,18-35
+P0358,Aarav Patel,53,Male,Pediatrics,Pneumonia,2025-05-22,2025-06-02,Emergency,50153.99,Completed,11,36-55
+P0359,Ishaan Nair,71,Female,General Medicine,Fracture,2025-06-23,2025-06-29,Elective,33339.18,Cancelled,6,56-75
+P0360,Meera Das,47,Female,General Medicine,Pneumonia,2024-06-20,2024-07-04,Emergency,34340.71,Cancelled,14,36-55
+P0361,Arjun Sharma,77,Male,Orthopedics,Migraine,2025-05-17,2025-05-27,Urgent,76022.44,Completed,10,76+
+P0362,Arjun Singh,64,Male,Cardiology,Diabetes,2024-09-14,2024-09-17,Emergency,13148.15,Cancelled,3,56-75
+P0363,Arjun Rao,87,Female,Dermatology,Fracture,2024-06-14,2024-06-19,Urgent,68921.86,Completed,5,76+
+P0364,Meera Reddy,51,Male,Dermatology,Pneumonia,2025-05-02,2025-05-08,Emergency,34353.67,Cancelled,6,36-55
+P0365,Ananya Reddy,81,Female,Pediatrics,Migraine,2024-01-02,2024-01-12,Urgent,16657.18,Completed,10,76+
+P0366,Diya Rao,25,Female,Neurology,Pneumonia,2024-07-06,2024-07-16,Emergency,65361.8,Completed,10,18-35
+P0367,Ishaan Nair,43,Male,Neurology,Skin Allergy,2025-07-25,2025-07-28,Emergency,61955.02,Cancelled,3,36-55
+P0368,Arjun Das,3,Male,Dermatology,Pneumonia,2024-03-20,2024-03-22,Elective,57791.78,Completed,2,0-17
+P0369,Nisha Singh,40,Female,Cardiology,Hypertension,2025-04-21,2025-05-02,Elective,38679.67,Completed,11,36-55
+P0370,Kavya Gupta,46,Female,Pediatrics,Pneumonia,2024-02-10,2024-02-22,Elective,5581.09,Completed,12,36-55
+P0371,Sana Rao,55,Female,Pediatrics,Migraine,2024-09-15,2024-09-25,Emergency,10127.46,Completed,10,36-55
+P0372,Ananya Kumar,13,Male,Neurology,Heart Disease,2024-06-09,2024-06-14,Urgent,79568.98,Completed,5,0-17
+P0373,Aarav Iyer,49,Other,General Medicine,Pneumonia,2025-09-02,2025-09-12,Urgent,53834.97,Completed,10,36-55
+P0374,Kavya Nair,77,Other,Cardiology,Fracture,2025-01-24,2025-02-03,Emergency,51254.14,Completed,10,76+
+P0375,Ananya Rao,25,Female,General Medicine,Skin Allergy,2024-06-27,2024-07-06,Emergency,74415.53,Completed,9,18-35
+P0376,Meera Sharma,15,Male,Pediatrics,Asthma,2024-11-01,2024-11-02,Urgent,37789.45,No-Show,1,0-17
+P0377,Rohan Singh,68,Male,Cardiology,Skin Allergy,2024-07-29,2024-08-08,Elective,40345.24,Completed,10,56-75
+P0378,Arjun Nair,89,Female,Dermatology,Fracture,2025-08-29,2025-09-10,Urgent,70505.28,Completed,12,76+
+P0379,Sana Iyer,32,Female,Neurology,Migraine,2025-04-14,2025-04-28,Elective,37655.35,Completed,14,18-35
+P0380,Kavya Kumar,5,Male,Dermatology,Diabetes,2025-07-07,2025-07-11,Emergency,65586.87,Completed,4,0-17
+P0381,Meera Patel,57,Female,General Medicine,Migraine,2024-10-04,2024-10-08,Elective,56682.49,Completed,4,56-75
+P0382,Aarav Iyer,69,Female,General Medicine,Migraine,2024-05-25,2024-06-05,Emergency,10204.89,Completed,11,56-75
+P0383,Vihaan Singh,76,Male,Pediatrics,Diabetes,2024-03-31,2024-04-12,Elective,39720.89,Completed,12,76+
+P0384,Nisha Reddy,4,Female,Cardiology,Asthma,2024-11-12,2024-11-16,Urgent,45674.79,Completed,4,0-17
+P0385,Diya Patel,12,Female,Pediatrics,Fracture,2024-04-28,2024-05-01,Emergency,3523.15,No-Show,3,0-17
+P0386,Rohan Reddy,50,Female,Dermatology,Skin Allergy,2024-10-17,2024-10-19,Elective,52459.21,No-Show,2,36-55
+P0387,Nisha Iyer,66,Male,Neurology,Migraine,2024-03-05,2024-03-11,Urgent,79258.82,Completed,6,56-75
+P0388,Meera Patel,38,Male,Neurology,Skin Allergy,2024-11-08,2024-11-22,Emergency,78559.17,Completed,14,36-55
+P0389,Diya Rao,56,Male,Pediatrics,Hypertension,2025-05-29,2025-06-11,Emergency,21883.94,Cancelled,13,56-75
+P0390,Ananya Nair,42,Other,Pediatrics,Hypertension,2025-10-02,2025-10-03,Emergency,57791.05,Completed,1,36-55
+P0391,Rohan Iyer,16,Female,Pediatrics,Asthma,2025-03-06,2025-03-10,Urgent,18837.7,Completed,4,0-17
+P0392,Nisha Singh,63,Female,General Medicine,Asthma,2025-06-08,2025-06-21,Emergency,21926.37,Completed,13,56-75
+P0393,Ishaan Reddy,15,Female,General Medicine,Heart Disease,2025-12-21,2026-01-02,Urgent,28587.87,Cancelled,12,0-17
+P0394,Sana Das,26,Female,Cardiology,Pneumonia,2024-01-16,2024-01-30,Emergency,77767.32,Completed,14,18-35
+P0395,Diya Rao,18,Female,Cardiology,Heart Disease,2024-09-02,2024-09-12,Elective,82477.77,Completed,10,18-35
+P0396,Diya Kumar,83,Male,Orthopedics,Asthma,2025-06-26,2025-07-05,Emergency,49416.08,Completed,9,76+
+P0397,Sana Kumar,23,Male,Cardiology,Skin Allergy,2024-12-08,2024-12-11,Elective,56101.1,Completed,3,18-35
+P0398,Sana Das,46,Male,General Medicine,Asthma,2024-06-08,2024-06-19,Emergency,52121.93,Completed,11,36-55
+P0399,Aarav Gupta,68,Female,Pediatrics,Diabetes,2024-06-25,2024-07-02,Elective,70127.04,Completed,7,56-75
+P0400,Aditya Rao,55,Female,General Medicine,Heart Disease,2025-10-29,2025-11-06,Emergency,83266.81,Completed,8,36-55
+P0401,Sana Iyer,46,Male,Neurology,Hypertension,2025-08-28,2025-09-06,Elective,50763.77,Completed,9,36-55
+P0402,Kavya Nair,8,Female,Neurology,Skin Allergy,2024-08-30,2024-09-01,Elective,59798.89,Completed,2,0-17
+P0403,Nisha Kumar,79,Female,Cardiology,Fracture,2025-06-01,2025-06-12,Urgent,63484.78,Completed,11,76+
+P0404,Ishaan Patel,22,Female,Orthopedics,Asthma,2024-03-23,2024-03-31,Elective,51801.82,Completed,8,18-35
+P0405,Aarav Patel,43,Female,Neurology,Diabetes,2025-07-30,2025-08-05,Elective,53085.13,Completed,6,36-55
+P0406,Arjun Singh,89,Female,Neurology,Skin Allergy,2024-08-08,2024-08-11,Elective,38856.57,Completed,3,76+
+P0407,Meera Patel,19,Male,Pediatrics,Pneumonia,2025-12-13,2025-12-16,Elective,9644.98,Completed,3,18-35
+P0408,Sana Singh,23,Male,Orthopedics,Migraine,2024-01-19,2024-01-30,Emergency,19500.15,Completed,11,18-35
+P0409,Meera Reddy,21,Male,Neurology,Asthma,2025-03-12,2025-03-24,Urgent,35710.04,Completed,12,18-35
+P0410,Aarav Iyer,34,Female,Pediatrics,Skin Allergy,2024-04-14,2024-04-25,Elective,61917.21,Cancelled,11,18-35
+P0411,Vihaan Sharma,2,Male,Pediatrics,Pneumonia,2025-10-23,2025-11-02,Emergency,11011.26,Completed,10,0-17
+P0412,Kavya Nair,25,Female,Dermatology,Diabetes,2024-08-08,2024-08-19,Urgent,47158.92,No-Show,11,18-35
+P0413,Aditya Reddy,36,Male,Dermatology,Diabetes,2025-09-30,2025-10-03,Emergency,8477.43,Completed,3,36-55
+P0414,Diya Reddy,42,Male,Neurology,Diabetes,2025-03-27,2025-03-31,Elective,65030.04,Completed,4,36-55
+P0415,Ananya Nair,6,Female,Pediatrics,Hypertension,2025-05-08,2025-05-17,Emergency,22808.07,Completed,9,0-17
+P0416,Aarav Iyer,85,Male,Cardiology,Diabetes,2025-03-10,2025-03-20,Elective,24095.99,Completed,10,76+
+P0417,Ananya Das,59,Female,Neurology,Hypertension,2024-04-28,2024-05-11,Emergency,46735.17,Completed,13,56-75
+P0418,Rohan Gupta,18,Female,Neurology,Skin Allergy,2025-03-31,2025-04-10,Emergency,5086.96,Completed,10,18-35
+P0419,Aditya Rao,46,Male,Cardiology,Hypertension,2025-07-09,2025-07-17,Emergency,15947.5,No-Show,8,36-55
+P0420,Ananya Das,34,Male,Cardiology,Heart Disease,2024-02-21,2024-02-22,Elective,73179.28,Completed,1,18-35
+P0421,Sana Patel,31,Female,Orthopedics,Fracture,2024-01-01,2024-01-04,Emergency,7364.49,Completed,3,18-35
+P0422,Meera Patel,17,Other,Cardiology,Skin Allergy,2025-07-25,2025-08-07,Emergency,61196.18,Completed,13,0-17
+P0423,Diya Sharma,6,Female,Neurology,Pneumonia,2025-05-19,2025-05-23,Elective,57610.71,Completed,4,0-17
+P0424,Meera Singh,55,Female,Cardiology,Pneumonia,2025-02-12,2025-02-26,Urgent,1864.36,Completed,14,36-55
+P0425,Ananya Das,57,Female,Orthopedics,Hypertension,2025-11-15,2025-11-26,Emergency,62205.41,Cancelled,11,56-75
+P0426,Arjun Kumar,6,Female,Pediatrics,Hypertension,2024-04-15,2024-04-18,Urgent,59943.5,Completed,3,0-17
+P0427,Arjun Rao,69,Female,Cardiology,Migraine,2024-10-10,2024-10-14,Elective,78548.71,No-Show,4,56-75
+P0428,Arjun Gupta,84,Female,Cardiology,Hypertension,2025-06-25,2025-07-05,Emergency,10642.19,Completed,10,76+
+P0429,Rohan Gupta,57,Male,General Medicine,Heart Disease,2024-09-13,2024-09-16,Elective,31125.96,Completed,3,56-75
+P0430,Aarav Patel,14,Female,Pediatrics,Pneumonia,2025-08-20,2025-08-24,Elective,59578.59,Completed,4,0-17
+P0431,Rohan Iyer,71,Male,Neurology,Asthma,2025-08-12,2025-08-26,Urgent,10862.28,Completed,14,56-75
+P0432,Arjun Reddy,44,Female,Orthopedics,Skin Allergy,2024-09-24,2024-09-26,Emergency,31159.56,Completed,2,36-55
+P0433,Arjun Nair,60,Female,Dermatology,Diabetes,2025-10-17,2025-10-31,Urgent,30352.34,Cancelled,14,56-75
+P0434,Ananya Iyer,11,Male,Pediatrics,Migraine,2025-03-23,2025-04-05,Emergency,42329.46,Completed,13,0-17
+P0435,Diya Das,25,Male,Neurology,Diabetes,2025-08-09,2025-08-11,Emergency,59625.72,Completed,2,18-35
+P0436,Aditya Patel,4,Female,Orthopedics,Diabetes,2024-01-11,2024-01-18,Elective,80953.77,Completed,7,0-17
+P0437,Sana Reddy,85,Male,Pediatrics,Migraine,2025-12-01,2025-12-06,Elective,41869.63,Completed,5,76+
+P0438,Nisha Reddy,64,Male,Orthopedics,Hypertension,2024-04-13,2024-04-18,Emergency,43824.73,Completed,5,56-75
+P0439,Sana Reddy,76,Female,Orthopedics,Diabetes,2025-04-11,2025-04-12,Urgent,61658.34,Completed,1,76+
+P0440,Ishaan Iyer,40,Male,Orthopedics,Pneumonia,2025-02-02,2025-02-09,Urgent,41515.09,Completed,7,36-55
+P0441,Ananya Iyer,13,Other,Neurology,Hypertension,2025-11-19,2025-11-26,Emergency,6667.44,Completed,7,0-17
+P0442,Ananya Sharma,65,Male,General Medicine,Skin Allergy,2024-12-10,2024-12-19,Urgent,52989.35,Completed,9,56-75
+P0443,Rohan Das,44,Female,Cardiology,Pneumonia,2024-02-16,2024-02-19,Emergency,37741.97,Completed,3,36-55
+P0444,Arjun Singh,29,Male,Dermatology,Fracture,2024-04-13,2024-04-25,Elective,43790.52,Completed,12,18-35
+P0445,Ananya Singh,7,Female,Cardiology,Fracture,2025-11-20,2025-11-27,Urgent,45309.74,Cancelled,7,0-17
+P0446,Aditya Rao,34,Female,General Medicine,Pneumonia,2025-08-11,2025-08-16,Emergency,10143.11,Completed,5,18-35
+P0447,Kavya Reddy,41,Male,Pediatrics,Asthma,2025-05-05,2025-05-17,Emergency,11194.29,Completed,12,36-55
+P0448,Ishaan Iyer,36,Female,Pediatrics,Migraine,2024-01-18,2024-01-23,Urgent,58108.22,Completed,5,36-55
+P0449,Vihaan Kumar,78,Male,Pediatrics,Diabetes,2024-08-20,2024-08-23,Emergency,59452.76,Completed,3,76+
+P0450,Vihaan Iyer,29,Female,Pediatrics,Hypertension,2024-10-17,2024-10-19,Elective,15125.38,Completed,2,18-35
+P0451,Aarav Singh,66,Female,Dermatology,Asthma,2024-11-05,2024-11-14,Emergency,73834.03,No-Show,9,56-75
+P0452,Arjun Kumar,86,Male,Dermatology,Migraine,2025-04-30,2025-05-08,Elective,38179.22,Completed,8,76+
+P0453,Rohan Kumar,80,Female,Dermatology,Diabetes,2024-04-10,2024-04-16,Elective,7744.26,Completed,6,76+
+P0454,Meera Singh,67,Female,Pediatrics,Pneumonia,2024-02-25,2024-03-06,Urgent,77250.98,Cancelled,10,56-75
+P0455,Arjun Patel,74,Male,Neurology,Heart Disease,2025-08-16,2025-08-22,Elective,12687.1,Completed,6,56-75
+P0456,Meera Kumar,10,Female,Orthopedics,Migraine,2025-01-28,2025-01-29,Elective,6284.8,Cancelled,1,0-17
+P0457,Vihaan Kumar,26,Female,Pediatrics,Asthma,2025-09-20,2025-09-27,Urgent,8711.03,Cancelled,7,18-35
+P0458,Meera Das,14,Male,Pediatrics,Migraine,2025-05-20,2025-06-02,Elective,22199.79,Completed,13,0-17
+P0459,Ananya Iyer,14,Female,Neurology,Migraine,2025-02-14,2025-02-28,Emergency,43824.73,Completed,14,0-17
+P0460,Diya Das,54,Female,Cardiology,Heart Disease,2025-10-05,2025-10-11,Elective,28896.42,Cancelled,6,36-55
+P0461,Arjun Singh,46,Female,Cardiology,Diabetes,2025-05-20,2025-06-01,Elective,79786.7,Cancelled,12,36-55
+P0462,Aarav Nair,90,Female,Orthopedics,Pneumonia,2024-01-23,2024-01-24,Emergency,25564.64,Completed,1,76+
+P0463,Sana Patel,9,Female,Neurology,Pneumonia,2025-08-01,2025-08-02,Urgent,38834.98,Completed,1,0-17
+P0464,Vihaan Rao,88,Female,General Medicine,Pneumonia,2024-12-07,2024-12-13,Elective,79331.21,Completed,6,76+
+P0465,Rohan Sharma,26,Male,Dermatology,Migraine,2024-11-18,2024-11-23,Elective,57978.88,Completed,5,18-35
+P0466,Sana Iyer,63,Male,Dermatology,Hypertension,2025-07-31,2025-08-03,Elective,52437.05,Completed,3,56-75
+P0467,Rohan Nair,52,Female,General Medicine,Fracture,2025-08-18,2025-08-22,Urgent,49137.51,Completed,4,36-55
+P0468,Nisha Nair,77,Male,General Medicine,Fracture,2025-03-22,2025-04-01,Elective,58394.62,Completed,10,76+
+P0469,Rohan Reddy,47,Male,Dermatology,Fracture,2025-12-01,2025-12-10,Elective,52387.35,Completed,9,36-55
+P0470,Kavya Nair,83,Male,Pediatrics,Pneumonia,2024-02-21,2024-02-29,Emergency,33308.52,Completed,8,76+
+P0471,Diya Gupta,90,Male,Cardiology,Skin Allergy,2024-11-11,2024-11-21,Emergency,2877.02,Completed,10,76+
+P0472,Sana Nair,46,Male,Pediatrics,Diabetes,2024-01-03,2024-01-06,Urgent,14396.13,Completed,3,36-55
+P0473,Arjun Rao,31,Female,Dermatology,Diabetes,2025-10-10,2025-10-21,Urgent,41586.69,No-Show,11,18-35
+P0474,Ishaan Das,30,Male,Pediatrics,Migraine,2024-04-27,2024-04-29,Emergency,44855.38,Completed,2,18-35
+P0475,Meera Rao,4,Male,Dermatology,Fracture,2025-08-06,2025-08-20,Elective,43578.4,Cancelled,14,0-17
+P0476,Ananya Gupta,47,Male,General Medicine,Pneumonia,2025-10-10,2025-10-13,Urgent,71406.33,Completed,3,36-55
+P0477,Diya Kumar,17,Female,Neurology,Asthma,2025-07-10,2025-07-24,Urgent,69978.75,Completed,14,0-17
+P0478,Diya Sharma,30,Male,Pediatrics,Pneumonia,2025-06-15,2025-06-26,Urgent,61826.9,No-Show,11,18-35
+P0479,Vihaan Reddy,81,Male,Orthopedics,Fracture,2025-08-07,2025-08-21,Elective,28893.94,Cancelled,14,76+
+P0480,Ananya Sharma,27,Other,Pediatrics,Pneumonia,2024-12-08,2024-12-10,Elective,80931.88,Completed,2,18-35
+P0481,Diya Sharma,62,Female,Pediatrics,Fracture,2024-07-28,2024-08-01,Emergency,13456.93,Completed,4,56-75
+P0482,Ananya Kumar,85,Male,Orthopedics,Asthma,2025-03-23,2025-03-26,Elective,75836.54,Completed,3,76+
+P0483,Vihaan Patel,52,Female,Cardiology,Asthma,2025-05-22,2025-05-29,Elective,24672.18,Completed,7,36-55
+P0484,Vihaan Singh,87,Male,General Medicine,Skin Allergy,2024-04-17,2024-04-29,Elective,55167.93,Completed,12,76+
+P0485,Nisha Rao,19,Female,Pediatrics,Fracture,2024-03-18,2024-03-29,Emergency,70147.63,Completed,11,18-35
+P0486,Arjun Rao,54,Female,General Medicine,Hypertension,2024-07-10,2024-07-22,Elective,16234.42,Completed,12,36-55
+P0487,Vihaan Kumar,61,Female,Orthopedics,Fracture,2025-07-05,2025-07-09,Emergency,19051.08,Completed,4,56-75
+P0488,Kavya Patel,78,Female,Pediatrics,Diabetes,2025-01-29,2025-02-01,Urgent,74935.48,Completed,3,76+
+P0489,Aditya Iyer,20,Male,Dermatology,Fracture,2024-06-04,2024-06-17,Urgent,19136.95,Completed,13,18-35
+P0490,Diya Rao,22,Female,Dermatology,Migraine,2025-12-08,2025-12-14,Emergency,30378.52,Cancelled,6,18-35
+P0491,Ananya Gupta,71,Female,Pediatrics,Skin Allergy,2025-10-03,2025-10-09,Elective,15778.79,Completed,6,56-75
+P0492,Diya Reddy,5,Female,Pediatrics,Asthma,2025-06-15,2025-06-22,Elective,52863.82,Completed,7,0-17
+P0493,Sana Singh,62,Male,Cardiology,Diabetes,2024-01-29,2024-02-02,Urgent,26500.86,Completed,4,56-75
+P0494,Aarav Iyer,68,Male,Cardiology,Diabetes,2024-12-18,2024-12-19,Urgent,58639.54,Completed,1,56-75
+P0495,Ananya Kumar,8,Female,General Medicine,Skin Allergy,2024-04-21,2024-05-01,Elective,64824.09,No-Show,10,0-17
+P0496,Aditya Das,67,Male,Orthopedics,Heart Disease,2025-02-25,2025-03-08,Elective,79546.05,Completed,11,56-75
+P0497,Arjun Singh,15,Female,Dermatology,Heart Disease,2025-04-10,2025-04-18,Elective,81817.49,Completed,8,0-17
+P0498,Diya Nair,74,Male,Neurology,Skin Allergy,2025-02-15,2025-02-25,Urgent,49859.29,Completed,10,56-75
+P0499,Ananya Iyer,66,Male,General Medicine,Pneumonia,2025-12-12,2025-12-16,Emergency,17278.19,Cancelled,4,56-75
+P0500,Aarav Sharma,40,Male,Neurology,Asthma,2025-08-10,2025-08-18,Elective,27349.24,Completed,8,36-55
+P0501,Arjun Nair,78,Male,Orthopedics,Heart Disease,2024-03-02,2024-03-13,Emergency,23348.19,Completed,11,76+
+P0502,Ishaan Reddy,42,Other,Orthopedics,Asthma,2024-01-10,2024-01-23,Emergency,22265.65,Completed,13,36-55
+P0503,Arjun Kumar,39,Male,Orthopedics,Asthma,2025-07-30,2025-08-11,Elective,81765.25,Completed,12,36-55
+P0504,Meera Nair,57,Male,Orthopedics,Heart Disease,2025-04-27,2025-05-09,Emergency,64794.76,No-Show,12,56-75
+P0505,Aditya Kumar,60,Female,Dermatology,Asthma,2024-03-03,2024-03-10,Elective,81678.87,Completed,7,56-75
+P0506,Sana Singh,48,Female,General Medicine,Asthma,2025-11-07,2025-11-12,Emergency,14319.06,Completed,5,36-55
+P0507,Sana Iyer,11,Female,General Medicine,Hypertension,2025-04-21,2025-04-29,Emergency,43824.73,Completed,8,0-17
+P0508,Ananya Sharma,25,Female,Orthopedics,Heart Disease,2025-01-04,2025-01-07,Elective,79629.58,Cancelled,3,18-35
+P0509,Diya Das,85,Female,Pediatrics,Heart Disease,2025-02-18,2025-03-02,Urgent,37222.45,Completed,12,76+
+P0510,Kavya Das,39,Male,Orthopedics,Heart Disease,2024-04-16,2024-04-26,Urgent,4095.53,Completed,10,36-55
+P0511,Ananya Reddy,34,Male,Neurology,Heart Disease,2025-02-01,2025-02-06,Urgent,53346.97,Completed,5,18-35
+P0512,Ananya Kumar,57,Female,General Medicine,Heart Disease,2025-02-17,2025-02-24,Emergency,67884.79,Completed,7,56-75
+P0513,Sana Rao,33,Male,Pediatrics,Hypertension,2025-05-13,2025-05-26,Urgent,62648.65,Completed,13,18-35
+P0514,Aarav Kumar,87,Female,Pediatrics,Asthma,2025-01-11,2025-01-15,Urgent,34145.21,Completed,4,76+
+P0515,Kavya Reddy,24,Male,Orthopedics,Fracture,2024-06-09,2024-06-15,Urgent,3856.33,Completed,6,18-35
+P0516,Ishaan Gupta,8,Female,Neurology,Migraine,2024-01-06,2024-01-11,Emergency,53279.4,Completed,5,0-17
+P0517,Ishaan Reddy,13,Female,Pediatrics,Migraine,2024-09-27,2024-10-09,Urgent,1661.13,No-Show,12,0-17
+P0518,Kavya Iyer,90,Male,Pediatrics,Skin Allergy,2024-04-14,2024-04-15,Elective,40212.75,No-Show,1,76+
+P0519,Nisha Sharma,21,Male,Dermatology,Fracture,2024-01-29,2024-02-07,Emergency,56886.83,Completed,9,18-35
+P0520,Aditya Gupta,23,Male,General Medicine,Asthma,2025-06-03,2025-06-11,Urgent,12646.9,Completed,8,18-35
+P0521,Kavya Nair,39,Male,General Medicine,Hypertension,2024-04-14,2024-04-25,Elective,69377.6,Cancelled,11,36-55
+P0522,Rohan Das,34,Male,Cardiology,Fracture,2025-01-20,2025-01-28,Elective,33762.22,Completed,8,18-35
+P0523,Arjun Gupta,17,Male,Pediatrics,Pneumonia,2024-08-10,2024-08-16,Emergency,73881.31,Completed,6,0-17
+P0524,Aarav Kumar,39,Male,Neurology,Migraine,2024-07-17,2024-07-30,Elective,13094.09,Cancelled,13,36-55
+P0525,Sana Kumar,59,Female,Pediatrics,Migraine,2025-01-22,2025-02-03,Emergency,30114.46,Completed,12,56-75
+P0526,Kavya Sharma,45,Female,Dermatology,Diabetes,2024-10-22,2024-10-29,Emergency,52293.11,Completed,7,36-55
+P0527,Ishaan Nair,20,Male,Cardiology,Pneumonia,2025-10-05,2025-10-10,Urgent,81578.7,No-Show,5,18-35
+P0528,Diya Sharma,27,Male,Neurology,Skin Allergy,2025-07-02,2025-07-13,Elective,10351.21,Completed,11,18-35
+P0529,Diya Reddy,31,Female,General Medicine,Skin Allergy,2024-08-18,2024-08-26,Emergency,43080.29,Completed,8,18-35
+P0530,Aarav Reddy,32,Male,Pediatrics,Diabetes,2024-05-17,2024-05-24,Urgent,17947.82,Completed,7,18-35
+P0531,Aarav Singh,57,Male,Cardiology,Skin Allergy,2024-05-27,2024-06-09,Emergency,38325.06,Completed,13,56-75
+P0532,Aarav Patel,59,Female,Orthopedics,Diabetes,2024-06-02,2024-06-06,Urgent,84201.92,No-Show,4,56-75
+P0533,Meera Nair,80,Female,Cardiology,Hypertension,2025-12-16,2025-12-24,Emergency,9452.01,Completed,8,76+
+P0534,Diya Reddy,22,Male,Neurology,Asthma,2025-06-08,2025-06-13,Elective,21621.59,Completed,5,18-35
+P0535,Meera Nair,52,Female,Cardiology,Diabetes,2024-05-14,2024-05-15,Emergency,15892.66,No-Show,1,36-55
+P0536,Meera Rao,56,Male,Pediatrics,Asthma,2025-02-05,2025-02-06,Urgent,8826.1,Completed,1,56-75
+P0537,Ishaan Iyer,81,Male,Neurology,Heart Disease,2024-06-10,2024-06-24,Elective,55938.86,Completed,14,76+
+P0538,Sana Gupta,72,Male,Neurology,Asthma,2025-03-15,2025-03-22,Elective,47102.65,Completed,7,56-75
+P0539,Ananya Das,6,Female,Dermatology,Hypertension,2024-10-13,2024-10-23,Urgent,64417.3,Completed,10,0-17
+P0540,Kavya Iyer,74,Female,Pediatrics,Diabetes,2025-05-05,2025-05-18,Emergency,32121.47,Completed,13,56-75
+P0541,Rohan Reddy,40,Female,Pediatrics,Heart Disease,2025-11-24,2025-11-27,Elective,25968.65,No-Show,3,36-55
+P0542,Meera Das,75,Male,General Medicine,Heart Disease,2024-03-27,2024-04-02,Emergency,50442.44,Completed,6,56-75
+P0543,Ananya Nair,13,Male,General Medicine,Skin Allergy,2025-07-30,2025-08-09,Urgent,55534.42,Completed,10,0-17
+P0544,Diya Sharma,17,Female,Orthopedics,Heart Disease,2025-12-30,2026-01-02,Urgent,14546.14,Completed,3,0-17
+P0545,Ananya Kumar,16,Female,General Medicine,Fracture,2024-09-26,2024-10-01,Elective,46529.54,Completed,5,0-17
+P0546,Rohan Reddy,49,Female,General Medicine,Pneumonia,2024-04-21,2024-04-23,Elective,17069.02,Completed,2,36-55
+P0547,Sana Reddy,19,Male,Pediatrics,Migraine,2024-08-23,2024-08-27,Emergency,56506.38,Completed,4,18-35
+P0548,Ananya Gupta,82,Female,Dermatology,Heart Disease,2024-12-09,2024-12-14,Elective,77929.77,Completed,5,76+
+P0549,Kavya Das,29,Male,General Medicine,Asthma,2024-08-22,2024-08-31,Emergency,50723.78,Cancelled,9,18-35
+P0550,Arjun Iyer,70,Male,Pediatrics,Pneumonia,2025-12-03,2025-12-08,Elective,33668.13,No-Show,5,56-75
+P0551,Arjun Das,56,Male,Orthopedics,Migraine,2024-04-21,2024-04-22,Elective,43824.73,Completed,1,56-75
+P0552,Diya Rao,82,Female,Cardiology,Migraine,2024-04-13,2024-04-21,Elective,60724.38,Cancelled,8,76+
+P0553,Arjun Nair,58,Female,Cardiology,Migraine,2024-10-12,2024-10-13,Emergency,4108.62,Completed,1,56-75
+P0554,Aarav Iyer,43,Female,Orthopedics,Migraine,2025-07-27,2025-08-03,Urgent,41077.7,Completed,7,36-55
+P0555,Aditya Sharma,5,Female,Cardiology,Diabetes,2024-01-05,2024-01-11,Urgent,24899.21,Cancelled,6,0-17
+P0556,Diya Singh,19,Female,General Medicine,Hypertension,2024-08-19,2024-08-25,Urgent,46296.62,Completed,6,18-35
+P0557,Rohan Patel,80,Female,Dermatology,Heart Disease,2025-12-03,2025-12-06,Urgent,52581.99,No-Show,3,76+
+P0558,Rohan Das,72,Male,General Medicine,Diabetes,2025-11-12,2025-11-22,Elective,41940.35,No-Show,10,56-75
+P0559,Diya Gupta,88,Female,Cardiology,Skin Allergy,2025-08-11,2025-08-21,Emergency,61927.14,Completed,10,76+
+P0560,Aditya Kumar,45,Male,Dermatology,Hypertension,2025-03-19,2025-03-31,Elective,16112.91,Completed,12,36-55
+P0561,Kavya Das,62,Male,Cardiology,Hypertension,2024-05-29,2024-05-30,Elective,17370.08,Completed,1,56-75
+P0562,Rohan Kumar,68,Male,Neurology,Asthma,2025-01-27,2025-02-03,Urgent,10975.99,Completed,7,56-75
+P0563,Rohan Patel,8,Male,Cardiology,Asthma,2024-05-15,2024-05-17,Emergency,2676.9,Completed,2,0-17
+P0564,Kavya Kumar,62,Male,General Medicine,Migraine,2024-12-30,2025-01-02,Emergency,47981.06,Completed,3,56-75
+P0565,Aarav Iyer,68,Male,General Medicine,Heart Disease,2025-12-13,2025-12-23,Emergency,33589.61,Cancelled,10,56-75
+P0566,Sana Singh,7,Male,Dermatology,Pneumonia,2024-12-02,2024-12-10,Urgent,43984.23,Completed,8,0-17
+P0567,Aditya Patel,38,Female,Cardiology,Migraine,2024-07-11,2024-07-18,Emergency,14011.04,Completed,7,36-55
+P0568,Aarav Das,73,Female,Dermatology,Hypertension,2024-11-30,2024-12-08,Urgent,81341.65,Completed,8,56-75
+P0569,Aditya Iyer,53,Male,Neurology,Skin Allergy,2025-12-01,2025-12-12,Urgent,36813.5,Cancelled,11,36-55
+P0570,Aarav Nair,62,Other,Orthopedics,Fracture,2025-02-09,2025-02-21,Elective,73516.94,Completed,12,56-75
+P0571,Vihaan Gupta,79,Female,Dermatology,Migraine,2024-01-31,2024-02-08,Emergency,31172.93,Completed,8,76+
+P0572,Aarav Das,64,Female,Dermatology,Skin Allergy,2025-07-24,2025-07-26,Emergency,84522.27,Completed,2,56-75
+P0573,Aarav Reddy,18,Male,Cardiology,Migraine,2024-03-02,2024-03-06,Urgent,38643.79,Completed,4,18-35
+P0574,Ananya Singh,73,Female,Neurology,Heart Disease,2025-12-29,2026-01-06,Elective,30749.87,Completed,8,56-75
+P0575,Arjun Reddy,19,Male,Orthopedics,Hypertension,2024-04-01,2024-04-07,Urgent,68136.3,Completed,6,18-35
+P0576,Ananya Sharma,57,Male,Orthopedics,Skin Allergy,2025-07-25,2025-08-06,Elective,72778.46,Completed,12,56-75
+P0577,Arjun Sharma,54,Female,Pediatrics,Pneumonia,2025-08-24,2025-09-06,Urgent,6409.89,Completed,13,36-55
+P0578,Ishaan Gupta,19,Female,Pediatrics,Skin Allergy,2024-10-02,2024-10-14,Emergency,41083.69,Cancelled,12,18-35
+P0579,Aarav Gupta,62,Male,Cardiology,Migraine,2024-02-21,2024-02-25,Emergency,11904.96,Completed,4,56-75
+P0580,Arjun Nair,74,Male,Dermatology,Pneumonia,2024-03-02,2024-03-06,Elective,44885.44,Cancelled,4,56-75
+P0581,Aarav Singh,51,Female,Pediatrics,Fracture,2024-05-13,2024-05-27,Elective,81008.76,Completed,14,36-55
+P0582,Sana Nair,81,Female,General Medicine,Migraine,2025-05-25,2025-06-01,Elective,83230.52,Completed,7,76+
+P0583,Meera Nair,54,Female,Pediatrics,Heart Disease,2024-03-27,2024-04-02,Emergency,11422.1,Completed,6,36-55
+P0584,Nisha Rao,39,Female,Orthopedics,Heart Disease,2024-03-02,2024-03-05,Emergency,76339.81,Completed,3,36-55
+P0585,Ananya Kumar,87,Female,Neurology,Hypertension,2025-01-16,2025-01-27,Elective,26821.26,Completed,11,76+
+P0586,Diya Rao,76,Female,Cardiology,Pneumonia,2025-08-24,2025-09-04,Urgent,56058.5,Completed,11,76+
+P0587,Ishaan Iyer,50,Female,General Medicine,Pneumonia,2024-11-16,2024-11-25,Elective,63841.18,Completed,9,36-55
+P0588,Kavya Iyer,71,Male,Pediatrics,Skin Allergy,2025-03-11,2025-03-15,Urgent,74564.45,Completed,4,56-75
+P0589,Aarav Nair,45,Female,General Medicine,Heart Disease,2024-09-28,2024-10-08,Elective,46148.85,Completed,10,36-55
+P0590,Rohan Rao,24,Female,Pediatrics,Diabetes,2024-07-30,2024-07-31,Elective,20574.45,Completed,1,18-35
+P0591,Ishaan Rao,23,Female,Cardiology,Asthma,2024-10-03,2024-10-11,Emergency,76813.22,Cancelled,8,18-35
+P0592,Rohan Rao,3,Male,General Medicine,Pneumonia,2024-03-14,2024-03-20,Emergency,26248.36,Completed,6,0-17
+P0593,Ananya Reddy,42,Male,Dermatology,Migraine,2024-01-30,2024-02-03,Urgent,33342.63,Completed,4,36-55
+P0594,Rohan Sharma,10,Male,Pediatrics,Skin Allergy,2024-07-26,2024-08-03,Elective,56647.76,Completed,8,0-17
+P0595,Diya Singh,22,Female,Pediatrics,Heart Disease,2024-09-01,2024-09-11,Urgent,36131.98,Completed,10,18-35
+P0596,Sana Reddy,75,Female,Pediatrics,Diabetes,2024-06-02,2024-06-16,Elective,84323.26,Completed,14,56-75
+P0597,Ananya Sharma,9,Female,Pediatrics,Skin Allergy,2025-10-23,2025-11-05,Elective,46282.7,Completed,13,0-17
+P0598,Meera Gupta,45,Female,Pediatrics,Heart Disease,2025-04-16,2025-04-28,Elective,21664.34,Cancelled,12,36-55
+P0599,Kavya Reddy,56,Female,Cardiology,Pneumonia,2024-07-23,2024-07-28,Urgent,72511.0,No-Show,5,56-75
+P0600,Aarav Kumar,49,Female,Dermatology,Fracture,2025-06-28,2025-06-30,Urgent,72992.29,Completed,2,36-55
