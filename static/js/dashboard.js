@@ -150,15 +150,11 @@ function getQueryString() {
 function getFilteredURL(endpoint) {
     const query = getQueryString();
 
-    return query
-        ? `${endpoint}?${query}`
-        : endpoint;
+    return query ? `${endpoint}?${query}` : endpoint;
 }
 
 function updateFilterStatus() {
-    const filters = getFilters();
-
-    const active = Object.values(filters)
+    const active = Object.values(getFilters())
         .filter(value => value !== "").length;
 
     elements.filterStatus.textContent = active
@@ -185,7 +181,7 @@ function scheduleRefresh() {
 }
 
 // ==========================================
-// LOAD FILTER OPTIONS
+// LOAD FILTER OPTIONS - FIXED
 // ==========================================
 
 function fillSelect(select, values, defaultLabel) {
@@ -194,7 +190,6 @@ function fillSelect(select, values, defaultLabel) {
     select.innerHTML = "";
 
     const firstOption = document.createElement("option");
-
     firstOption.value = "";
     firstOption.textContent = defaultLabel;
 
@@ -217,27 +212,31 @@ function fillSelect(select, values, defaultLabel) {
 async function loadOptions() {
     const data = await fetchJSON(API.options);
 
+    // Backend uses singular key: disease
     fillSelect(
         elements.disease,
-        getArray(data, ["diseases"]),
+        getArray(data, ["disease", "diseases"]),
         "All Diseases"
     );
 
+    // Backend uses singular key: department
     fillSelect(
         elements.department,
-        getArray(data, ["departments"]),
+        getArray(data, ["department", "departments"]),
         "All Departments"
     );
 
+    // Backend uses singular key: gender
     fillSelect(
         elements.gender,
-        getArray(data, ["genders"]),
+        getArray(data, ["gender", "genders"]),
         "All Genders"
     );
 
+    // Backend uses singular key: admission_type
     fillSelect(
         elements.admission,
-        getArray(data, ["admission_types", "admissionTypes"]),
+        getArray(data, ["admission_type", "admission_types"]),
         "All Types"
     );
 }
@@ -267,7 +266,7 @@ async function loadSummary() {
         ])
     );
 
-    // FIXED: Backend returns average_bill
+    // Correct backend field: average_bill
     elements.bill.textContent = formatCurrency(
         getValue(data, [
             "average_bill",
@@ -313,9 +312,7 @@ async function loadPatients() {
     if (patients.length === 0) {
         elements.rows.innerHTML = `
             <tr>
-                <td colspan="10">
-                    No patient records found.
-                </td>
+                <td colspan="10">No patient records found.</td>
             </tr>
         `;
 
@@ -389,7 +386,6 @@ function drawChart(id, type, labels, values, label) {
                     display:
                         type === "doughnut" ||
                         type === "pie",
-
                     position: "bottom"
                 }
             },
@@ -544,9 +540,7 @@ async function refreshDashboard() {
 
     elements.rows.innerHTML = `
         <tr>
-            <td colspan="10">
-                Loading patient records...
-            </td>
+            <td colspan="10">Loading patient records...</td>
         </tr>
     `;
 
@@ -599,7 +593,6 @@ elements.uploadForm.addEventListener("submit", async event => {
     }
 
     const formData = new FormData();
-
     formData.append("file", file);
 
     const submitButton =
@@ -618,8 +611,7 @@ elements.uploadForm.addEventListener("submit", async event => {
         });
 
         elements.uploadMessage.textContent =
-            result.message ||
-            "Dataset uploaded successfully.";
+            result.message || "Dataset uploaded successfully.";
 
         elements.csvFile.value = "";
 
@@ -682,10 +674,7 @@ async function initializeDashboard() {
         await refreshDashboard();
 
     } catch (error) {
-        console.error(
-            "Initialization error:",
-            error
-        );
+        console.error("Initialization error:", error);
 
         elements.rows.innerHTML = `
             <tr>

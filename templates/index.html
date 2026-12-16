@@ -22,7 +22,18 @@
         <p>Explore patient admissions, demographics and hospital activity</p>
     </div>
 
-    <div class="pill">● Analytics Dashboard</div>
+    <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+        <div class="pill">● Analytics Dashboard</div>
+
+        <form method="POST" action="{{ url_for('logout') }}">
+            <button type="submit"
+                    style="background:#dc2626; color:white; border:none;
+                           padding:11px 18px; border-radius:8px;
+                           font-weight:bold; cursor:pointer;">
+                Logout
+            </button>
+        </form>
+    </div>
 </header>
 
 <main class="container">
@@ -54,10 +65,8 @@
 
             <label>
                 Search Patient
-                <input
-                    type="text"
-                    id="search"
-                    placeholder="Enter patient name or ID">
+                <input type="text" id="search"
+                       placeholder="Enter patient name or ID">
             </label>
 
             <label>
@@ -139,7 +148,6 @@
                 <h3>Monthly Admissions</h3>
                 <span>Admission Trend</span>
             </div>
-
             <div class="chart-box">
                 <canvas id="monthlyChart"></canvas>
             </div>
@@ -150,7 +158,6 @@
                 <h3>Disease Distribution</h3>
                 <span>Conditions</span>
             </div>
-
             <div class="chart-box">
                 <canvas id="diseaseChart"></canvas>
             </div>
@@ -161,7 +168,6 @@
                 <h3>Department Admissions</h3>
                 <span>Workload</span>
             </div>
-
             <div class="chart-box">
                 <canvas id="departmentChart"></canvas>
             </div>
@@ -172,7 +178,6 @@
                 <h3>Gender Distribution</h3>
                 <span>Demographics</span>
             </div>
-
             <div class="chart-box">
                 <canvas id="genderChart"></canvas>
             </div>
@@ -198,7 +203,6 @@
     <section class="panel">
 
         <div class="panel-head table-heading">
-
             <div>
                 <h3>Patient Records</h3>
                 <span class="subtext" id="recordCount">
@@ -206,17 +210,12 @@
                 </span>
             </div>
 
-            <a
-                class="download"
-                id="exportBtn"
-                href="/api/export">
+            <a class="download" id="exportBtn" href="/api/export">
                 Download Filtered CSV ↓
             </a>
-
         </div>
 
         <div class="table-wrap">
-
             <table>
                 <thead>
                     <tr>
@@ -239,7 +238,6 @@
                     </tr>
                 </tbody>
             </table>
-
         </div>
 
     </section>
@@ -259,11 +257,7 @@
 
         <form id="uploadForm">
 
-            <input
-                type="file"
-                id="csvFile"
-                accept=".csv"
-                required>
+            <input type="file" id="csvFile" accept=".csv" required>
 
             <button type="submit">
                 Upload and Process CSV
@@ -271,10 +265,9 @@
 
         </form>
 
-        <p
-            id="uploadMessage"
-            class="upload-message"
-            aria-live="polite">
+        <p id="uploadMessage"
+           class="upload-message"
+           aria-live="polite">
         </p>
 
     </section>

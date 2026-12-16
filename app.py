@@ -1,5 +1,8 @@
 
-from flask import Flask, render_template, jsonify, request, Response
+from flask import Flask, render_template, jsonify, request, Response, redirect, url_for, session, flash
+from werkzeug.security import check_password_hash
+from functools import wraps
+import os
 from pathlib import Path
 import sqlite3
 import threading
@@ -20,6 +23,13 @@ RAW = ROOT / "dataset" / "hospital_patients_raw.csv"
 CLEAN = ROOT / "dataset" / "hospital_patients_cleaned.csv"
 
 app = Flask(__name__)
+
+# Set SECRET_KEY, ADMIN_USERNAME and ADMIN_PASSWORD_HASH in your environment.
+app.secret_key = os.environ.get("SECRET_KEY", "local-development-key-change-before-deployment")
+app.config["SESSION_COOKIE_HTTPONLY"] = True
+app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
+app.config["SESSION_COOKIE_SECURE"] = os.environ.get("RENDER", "") != ""
+app.config["PERMANENT_SESSION_LIFETIME"] = 60 * 60 * 8
 
 app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024
 
@@ -115,6 +125,69 @@ def where_clause(filters):
         where = " WHERE " + " AND ".join(clauses)
 
     return where, values
+
+
+# -----------------------------------------
+# ADMIN AUTHENTICATION
+# -----------------------------------------
+
+def admin_is_configured():
+    return bool(
+        os.environ.get("ADMIN_USERNAME")
+        and os.environ.get("ADMIN_PASSWORD_HASH")
+    )
+
+
+@app.before_request
+def require_admin_login():
+    # Public routes: login, health check and static assets.
+    if request.endpoint in ("login", "health", "static"):
+        return None
+
+    if not session.get("admin_logged_in"):
+        if request.path.startswith("/api/"):
+            return jsonify({"error": "Please log in to access this resource."}), 401
+        return redirect(url_for("login"))
+
+    return None
+
+
+@app.route("/login", methods=["GET", "POST"])
+def login():
+    if session.get("admin_logged_in"):
+        return redirect(url_for("index"))
+
+    if not admin_is_configured():
+        return (
+            "Admin login is not configured. Set ADMIN_USERNAME and "
+            "ADMIN_PASSWORD_HASH environment variables, then restart the app.",
+            500
+        )
+
+    error = None
+
+    if request.method == "POST":
+        username = request.form.get("username", "").strip()
+        password = request.form.get("password", "")
+
+        expected_username = os.environ.get("ADMIN_USERNAME", "")
+        password_hash = os.environ.get("ADMIN_PASSWORD_HASH", "")
+
+        if username == expected_username and check_password_hash(password_hash, password):
+            session.clear()
+            session["admin_logged_in"] = True
+            session.permanent = True
+            return redirect(url_for("index"))
+
+        error = "Incorrect username or password."
+
+    return render_template("login.html", error=error)
+
+
+@app.route("/logout", methods=["POST"])
+def logout():
+    session.clear()
+    return redirect(url_for("login"))
 
 
 # -----------------------------------------
